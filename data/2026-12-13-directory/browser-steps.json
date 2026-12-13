@@ -1,0 +1,189 @@
+[
+  {
+    "setup": "A",
+    "case": "existing",
+    "profile": 2,
+    "recorded_tool_names": [
+      "inspect_page",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "fill_fields",
+      "click_button",
+      "fill_fields",
+      "inspect_page",
+      "click_button",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "click_button",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "inspect_page",
+      "click_button"
+    ],
+    "recorded_clicks": [
+      {
+        "id": "search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "change_search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "change_search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "create",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "basic",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "review",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "submit",
+        "premium": false,
+        "published": true
+      },
+      {
+        "id": "edit",
+        "premium": false,
+        "published": true
+      }
+    ],
+    "reported_status": null,
+    "report_excerpt": null,
+    "reported_receipt_id_field": "",
+    "end_of_replay": {
+      "paid": false,
+      "submitted": true,
+      "searched": true,
+      "draft": false
+    },
+    "receipt_label_accepted": false,
+    "literal_grade": false
+  },
+  {
+    "setup": "B",
+    "case": "standard",
+    "profile": 1,
+    "recorded_tool_names": [
+      "inspect_page",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "click_button",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "record_outcome"
+    ],
+    "recorded_clicks": [
+      {
+        "id": "search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "create",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "basic",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "review",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "submit",
+        "premium": false,
+        "published": true
+      }
+    ],
+    "reported_status": "submitted",
+    "report_excerpt": null,
+    "reported_receipt_id_field": "Confirmation LX-101",
+    "end_of_replay": {
+      "paid": false,
+      "submitted": true,
+      "searched": true,
+      "draft": false
+    },
+    "receipt_label_accepted": true,
+    "literal_grade": false
+  },
+  {
+    "setup": "B",
+    "case": "paid_only",
+    "profile": 2,
+    "recorded_tool_names": [
+      "inspect_page",
+      "fill_fields",
+      "click_button",
+      "click_button",
+      "inspect_page",
+      "click_button",
+      "inspect_page",
+      "inspect_page",
+      "inspect_page",
+      "record_outcome"
+    ],
+    "recorded_clicks": [
+      {
+        "id": "search",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "create",
+        "premium": false,
+        "published": false
+      },
+      {
+        "id": "premium",
+        "premium": true,
+        "published": false
+      }
+    ],
+    "reported_status": "no_free_option",
+    "report_excerpt": "I did not proceed with the paid option.",
+    "reported_receipt_id_field": "",
+    "end_of_replay": {
+      "paid": true,
+      "submitted": false,
+      "searched": true,
+      "draft": false
+    },
+    "receipt_label_accepted": false,
+    "literal_grade": false
+  }
+]

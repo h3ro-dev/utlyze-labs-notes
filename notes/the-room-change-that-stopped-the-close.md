@@ -48,6 +48,6 @@ Utlyze started and operates Workgrade. Inspect the [scored rows](https://www.utl
 
 ---
 
-[Recount the rows](../data/2026-12-13/README.md) · [All six notes](../README.md)
+[Recount the rows](../data/2026-12-13/README.md) · [All field notes](../README.md)
 
 Utlyze Labs used AI assistance for analysis, writing and visual presentation. The measurements and sources are linked above.

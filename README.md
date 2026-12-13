@@ -6,6 +6,12 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [![In one simulated hotel shift, 17 of 27 passed with the full history and 4 of 27 with a short note.](figures/shift.png)](notes/the-room-change-that-stopped-the-close.md)
 
+## Directory test supplement · December 13, 2026
+
+### [The upgrade the AI said it skipped](notes/the-upgrade-the-agent-said-it-skipped.md)
+
+We applied three grading rules to the same actions. One setup passed 14 of 14 on the status code, 13 when the checks included the page and accepted labels on IDs, and 10 when the ID had to stand alone. The other passed 13 under every rule. [Read the field note](https://www.utlyze.com/notes/the-upgrade-the-agent-said-it-skipped) · [Download the offline replay](https://www.utlyze.com/labs/2026-12-13/listing-replay.zip) · [Recalculate the scores](data/2026-12-13-directory/README.md).
+
 ## Six investigations from December 13, 2026
 
 ### [The books balanced. The AI still couldn’t close the hotel shift.](notes/the-room-change-that-stopped-the-close.md)
