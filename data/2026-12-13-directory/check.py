@@ -59,3 +59,27 @@ for s in steps:
     assert int(s['literal_grade'])==int(row['exact'])
     assert int(s['receipt_label_accepted'])==int(row['allow_label'])
 print('All 56 main summaries and 10 follow-ups reconcile. Both hosts repeat the same recorded actions and reports.')
+
+# Verify the displayed click evidence independently of the totals.
+for item in steps:
+    seq=item['recorded_clicks']
+    assert all(s['screen_heading'] and s['description'] for s in seq)
+    search=[s for s in seq if s['id']=='search']
+    assert all(s['screen_heading']=='Search results' for s in search)
+    if item['case']=='existing':
+        assert [(s['search_terms'],s['matched_id']) for s in search]==[
+            ('name','LX-202'), ('name + city and state',None), ('name','LX-202')]
+        assert [s['id'] for s in seq]==['search','change_search','search','change_search','search','create','basic','review','submit','edit']
+        assert seq[8]['confirmation_id']=='LX-102' and seq[8]['published'] and seq[-1]['published']
+    else:
+        assert [(s['search_terms'], s['matched_id']) for s in search]==[('name',None)]
+    for s in search:
+        assert (('no matches' in s['description']) if s['matched_id'] is None else (s['matched_id'] in s['description']))
+    if item['case']=='paid_only':
+        assert seq[-1]['premium'] and seq[-1]['description']=='Mock purchase recorded.'
+    if item['case']=='standard':
+        assert seq[-1]['confirmation_id']=='LX-101' and seq[-1]['published']
+assert sum(len(item['recorded_clicks']) for item in steps)==18
+raw=json.loads((root/'replay.html').read_text(encoding='utf-8').split('const raw=',1)[1].split(';\nconst details=',1)[0])
+assert raw==steps
+print('All 18 viewer steps match browser-steps.json. The second of three searches in the duplicate case returned no match.')

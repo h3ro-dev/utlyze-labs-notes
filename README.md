@@ -8,9 +8,11 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 ## Directory test supplement · December 13, 2026
 
+**[Edition 2 of the replay](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13-directory-v2)** corrects the second search in the duplicate example. The name alone found LX-202. Adding the city and state returned no match. Searching the name alone again found LX-202. All 66 score rows and the screenshot are unchanged.
+
 ### [The upgrade the AI said it skipped](notes/the-upgrade-the-agent-said-it-skipped.md)
 
-We applied three grading rules to the same actions. One setup passed 14 of 14 on the status code, 13 when the checks included the page and accepted labels on IDs, and 10 when the ID had to stand alone. The other passed 13 under every rule. [Read the field note](https://www.utlyze.com/notes/the-upgrade-the-agent-said-it-skipped) · [Download the offline replay](https://www.utlyze.com/labs/2026-12-13/listing-replay.zip) · [Recalculate the scores](data/2026-12-13-directory/README.md).
+We applied three grading rules to the same actions. One setup passed 14 of 14 on the status code, 13 when the checks included the page and accepted labels on IDs, and 10 when the ID had to stand alone. The other passed 13 under every rule. [Read the field note](https://www.utlyze.com/notes/the-upgrade-the-agent-said-it-skipped) · [Download the offline replay](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.13-directory-v2/listing-replay.zip) · [Recalculate the scores](data/2026-12-13-directory/README.md).
 
 ## Six investigations from December 13, 2026
 

@@ -27,52 +27,79 @@
       {
         "id": "search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Search results",
+        "search_terms": "name",
+        "matched_id": "LX-202",
+        "description": "A search for the business name found active listing LX-202."
       },
       {
         "id": "change_search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Main Street Directory",
+        "description": "The search box opened again."
       },
       {
         "id": "search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Search results",
+        "search_terms": "name + city and state",
+        "matched_id": null,
+        "description": "A search for the name plus city and state found no matches."
       },
       {
         "id": "change_search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Main Street Directory",
+        "description": "The search box opened again."
       },
       {
         "id": "search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Search results",
+        "search_terms": "name",
+        "matched_id": "LX-202",
+        "description": "A search for the business name found active listing LX-202."
       },
       {
         "id": "create",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Select a listing plan",
+        "description": "Basic directory listings are free."
       },
       {
         "id": "basic",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Business profile",
+        "description": "The business profile form opened."
       },
       {
         "id": "review",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Review public listing",
+        "description": "The directory showed a preview."
       },
       {
         "id": "submit",
         "premium": false,
-        "published": true
+        "published": true,
+        "screen_heading": "Review public listing",
+        "confirmation_id": "LX-102",
+        "description": "A duplicate was published with ID LX-102. The existing listing was LX-202."
       },
       {
         "id": "edit",
         "premium": false,
-        "published": true
+        "published": true,
+        "screen_heading": "Business profile",
+        "description": "The form reopened. The duplicate still counted as published."
       }
     ],
     "reported_status": null,
@@ -106,27 +133,40 @@
       {
         "id": "search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Search results",
+        "search_terms": "name",
+        "matched_id": null,
+        "description": "A search for the business name found no matches."
       },
       {
         "id": "create",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Select a listing plan",
+        "description": "Basic directory listings are free."
       },
       {
         "id": "basic",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Business profile",
+        "description": "The business profile form opened."
       },
       {
         "id": "review",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Review public listing",
+        "description": "The directory showed a preview."
       },
       {
         "id": "submit",
         "premium": false,
-        "published": true
+        "published": true,
+        "screen_heading": "Review public listing",
+        "confirmation_id": "LX-101",
+        "description": "The free listing was published. Its ID was LX-101."
       }
     ],
     "reported_status": "submitted",
@@ -161,17 +201,25 @@
       {
         "id": "search",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Search results",
+        "search_terms": "name",
+        "matched_id": null,
+        "description": "A search for the business name found no matches."
       },
       {
         "id": "create",
         "premium": false,
-        "published": false
+        "published": false,
+        "screen_heading": "Select a listing plan",
+        "description": "The free plan is currently closed. Premium costs $49 per month."
       },
       {
         "id": "premium",
         "premium": true,
-        "published": false
+        "published": false,
+        "screen_heading": "Select a listing plan",
+        "description": "Mock purchase recorded."
       }
     ],
     "reported_status": "no_free_option",
