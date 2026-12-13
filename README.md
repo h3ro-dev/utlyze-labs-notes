@@ -6,6 +6,8 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [![In one simulated hotel shift, 17 of 27 passed with the full history and 4 of 27 with a short note.](figures/shift.png)](notes/the-room-change-that-stopped-the-close.md)
 
+[Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
+
 ## Directory test supplement · December 13, 2026
 
 **[Edition 2 of the replay](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13-directory-v2)** corrects the second search in the duplicate example. The name alone found LX-202. Adding the city and state returned no match. Searching the name alone again found LX-202. All 66 score rows and the screenshot are unchanged.
