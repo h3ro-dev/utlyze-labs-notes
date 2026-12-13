@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "schema_version": "workgrade-shift-receipt/v1",
+    "public_key_fingerprint_sha256": "d6e0a11b5a27bf0a3cad3b8fddf4ca3724785b528f224804ec0d88aa4a1105d0",
+    "results_sha256": "9d9a221d466b736eb143c893775a97fb66b692a3b77ac78920921e082796e48a",
+    "plates_sha256": {
+      "plan": "66004c8039e8a705f9364eef04cb351c3985d70cde6d71dfd410d0c1abd78aaf",
+      "bank": "a7e6c7c491e1ebc22380a107a759a9a5a9fad065c4fff0a6a45fdf385d0d2a4f",
+      "rooms": "a20cad2f2dfe35bc4622a09a9387197eb8a014546623613e382f3ee172a8634d"
+    }
+  },
+  "signing_algorithm": "Ed25519",
+  "signature_base64": "RbZfp2VPtSKnZk9pPRzL2SsS6csRofx6r/3KWzLBiEtMreOptwSK8PAbYDGb95EEH9Syi6qCoyfc25Jq9euTDg=="
+}

@@ -1,0 +1,52 @@
+# Utlyze Labs
+
+How do you know an AI is ready to hand its work to someone else? Start with a hotel clerk who got the cash balance exactly right, then tried to text the wrong guest.
+
+[Read the interactive notes](https://www.utlyze.com/notes?tag=utlyze-labs) · [Subscribe via RSS](https://www.utlyze.com/labs/feed.xml) · [Get the data](https://www.utlyze.com/labs/2026-12-13/utlyze-labs-data.zip)
+
+[![In one simulated hotel shift, 17 of 27 passed with the full history and 4 of 27 with a short note.](figures/shift.png)](notes/the-room-change-that-stopped-the-close.md)
+
+## Six investigations from December 13, 2026
+
+### [The books balanced. The AI still couldn’t close the hotel shift.](notes/the-room-change-that-stopped-the-close.md)
+
+In a simulated hotel, 17 of 27 AI configurations passed with the full conversation. Four passed with the same images and a short handoff. The cash balance alone did not expose the wrong guest. [Explore the result](https://www.utlyze.com/notes/the-room-change-that-stopped-the-close)
+
+### [Every cell was right. The instructions were wrong.](notes/perfect-tables-wrong-instructions.md)
+
+Across five internal studies, 217 submissions had every table cell right. Of those, 81 still failed the complete review. Eleven carried a material error. [Explore the result](https://www.utlyze.com/notes/perfect-tables-wrong-instructions)
+
+### [The score fell by one. Which 23 answers changed?](notes/one-less-correct-answer-23-changes.md)
+
+Reversing records cost one net pass across 435 decisions. Twelve successes disappeared and eleven new ones appeared. We also checked two repeats of the original order. [Explore the result](https://www.utlyze.com/notes/one-less-correct-answer-23-changes)
+
+### [What should you keep when you switch AI models?](notes/what-to-keep-when-switching-ai-models.md)
+
+Carrying the edit history into a short optimization run took 46.5% more input tokens. It rescued no failed cases across 30 held-out work orders evaluated on two models. [Explore the result](https://www.utlyze.com/notes/what-to-keep-when-switching-ai-models)
+
+### [A pair of gloves buzzed before the AI finished its answer](notes/a-pulse-before-the-answer-ended.md)
+
+Three consecutive probability readings triggered a command to two haptic gloves. The laptop sent it about half a second before the final model record. One session, one wearer. [Explore the result](https://www.utlyze.com/notes/a-pulse-before-the-answer-ended)
+
+### [One Mac, two clocks and a speed estimate we had to correct](notes/one-mac-two-clocks.md)
+
+On one M3 Ultra workload, we replaced a rough estimate of 184 tokens per second with the measured 122.65. The 31 request timings show why the shortcut failed. [Explore the result](https://www.utlyze.com/notes/one-mac-two-clocks)
+
+## Check the measurements
+
+Download this repository and run these commands in its top-level directory. The first two checks use standard command-line tools and Python 3.9 or later. The final check requires Node 22 or later.
+
+```sh
+cd data/2026-12-13
+shasum -a 256 -c SHA256SUMS
+python3 check.py
+node check-workgrade.mjs workgrade
+```
+
+All three checks work offline. Use `node check-workgrade.mjs` without the last argument to compare the two Workgrade datasets to the pinned public originals online. See the [field definitions and sampling limits](data/2026-12-13/README.md). The scripts recount saved observations. They cannot rerun the original models, reproduce a wearer's sensation, or independently validate the judgments.
+
+## Who is behind the work?
+
+Utlyze started and operates [Workgrade](https://workgrade.org/) and developed the tools evaluated in the five handoff studies. Utlyze Labs used AI assistance for analysis, writing and visual presentation. Each article links the evidence, relevant earlier work and the limits of the comparison.
+
+If you find a discrepancy, [open an issue](https://github.com/h3ro-dev/utlyze-labs-notes/issues/new) with the file, the row and the calculation you expected. Please keep private records out of public reports.

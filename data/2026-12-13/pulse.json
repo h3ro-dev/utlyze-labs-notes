@@ -1,0 +1,33 @@
+{
+  "experiment_date": "2026-10-20",
+  "scope": "One physical live prototype run, one wearer. Laptop software timestamps only.",
+  "model": "Llama 3.1 8B",
+  "streamed_probability_rows": 43,
+  "model_source": "Local generation",
+  "command": {
+    "frame_duration_ms": 200,
+    "count": 2,
+    "index_motor_level": 4,
+    "wrist_motor_level": 2,
+    "level_scale": 100
+  },
+  "events": [
+    {
+      "event": "triggering_token_received",
+      "elapsed_ms": 86.159958
+    },
+    {
+      "event": "two_frames_socket_send_completed",
+      "elapsed_ms": 86.790958
+    },
+    {
+      "event": "model_terminal_record_received",
+      "elapsed_ms": 581.240667
+    }
+  ],
+  "checks": {
+    "player_observed_frame_count": 2,
+    "post_run_active_effects": 0,
+    "physical_latency_measured": false
+  }
+}
