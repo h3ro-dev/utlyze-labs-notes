@@ -1,0 +1,7 @@
+input,comparison,pairs,left_finished,right_finished,only_left,only_right,repeat93_baseline_flipped,repeat93_right_beat_both_baseline,repeat93_right_lost_to_both_baseline
+images,brief_vs_brief_log,123,41,71,3,33,16,23,1
+images,structured_vs_structured_log,122,39,72,3,36,18,25,1
+images,brief_log_vs_structured_log,123,71,72,10,11,,,
+transcript,brief_vs_brief_log,33,0,3,0,3,,,
+transcript,structured_vs_structured_log,33,1,3,0,2,,,
+transcript,brief_log_vs_structured_log,33,3,3,0,0,,,

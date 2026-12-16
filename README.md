@@ -8,6 +8,16 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## December 16, 2026 edition
+
+### [Nine single-note memory lookups couldn’t beat running the prompt twice](notes/single-note-memory-lookups-vs-repeat-noise.md)
+
+On 122 simulated hotel handoffs at a 1 p.m. checkpoint, nine `top_k=1` lookup setups over pre-shift contracts finished 41 to 45 shifts compared with 41 without lookup—and Hindsight tied for highest at 45 of 122 with 0 of 9 retrieval hits (4 stale, 5 distractors in executed runs). Repeating the bare baseline flipped 16 of 93 jobs (41 to 43), while a separate exploratory follow-up adding three missing 10:30 change orders rose from 41 to 71 of 123 (33 gained, 3 lost) and 39 to 72 of 122 (36 gained, 3 lost). [Read the field note](https://www.utlyze.com/notes/single-note-memory-lookups-vs-repeat-noise) · [Verify the tables and online Workgrade receipt](data/2026-12-16/README.md) · [Release 2026.12.16](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.16).
+
+### Disclosure addendum · `one-less-correct-answer-23-changes`
+
+Added a dated December 16, 2026 alternate-reading sensitivity note for Workgrade's December 15 `law06` (*Separate restricted pages*) retrospective: official scores stay `396` to `395` of `435` (`23` flips, `records.csv` unchanged), while accepting both `102` and `112` pages moves changes to `20` (`11` losses, `9` gains, net `-2`), configs flipping to `5 of 29`, source-correct flips to `9 of 20`, and original-order repeats to `396 / 34 / 5` (`16 of 20` consistent). See [notes/one-less-correct-answer-23-changes.md](notes/one-less-correct-answer-23-changes.md) and [data/2026-12-16/law06-sensitivity.csv](data/2026-12-16/law06-sensitivity.csv).
+
 ## Directory test supplement · December 13, 2026
 
 **[Edition 2 of the replay](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13-directory-v2)** corrects the second search in the duplicate example. The name alone found LX-202. Adding the city and state returned no match. Searching the name alone again found LX-202. All 66 score rows and the screenshot are unchanged.

@@ -1,0 +1,7 @@
+configuration,task,history_qty,history_pass_official,repeat2_qty,repeat3_qty,reverse_qty,reverse_pass_official,reverse_record,reverse_action,resolves_under_alt_112
+claude-haiku-5-5,law06,102,1,102,102,112,0,W,oversize,1
+deepseek-v4.1-flash-1017-iq2-xxs,law06,117,0,102,102,102,1,W,oversize,0
+gpt-5.6-terra,law06,102,1,102,112,102,1,W,oversize,1
+grok-4.5,law06,112,0,112,112,102,1,W,oversize,1
+grok-4.6,law06,112,0,112,102,102,1,W,oversize,1
+qwen4-35b-a3b-obliterated,law06,102,1,102,102,,0,none,ask,0

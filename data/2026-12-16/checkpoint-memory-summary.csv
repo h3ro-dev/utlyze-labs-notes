@@ -1,0 +1,11 @@
+method_id,label,retrieval_hits_of_9,retrieval_stale_primary,retrieval_distractor_primary,retrieval_no_result_primary,hotel_1213_of_40,hotel_1214_of_41,hotel_1215_of_41,common_finished_of_122,checks_met,checks_scored,shared_with_baseline_of_122,repeat93_distinct,repeat93_baseline_flipped,repeat93_beat_both_baseline,repeat93_lost_to_both_baseline,repeat93_all_three_agreed
+brief,No lookup (status only),,,,,12,14,15,41,388,976,0,,16,,,
+recency,Most recent account note,3,0,6,0,17,13,14,44,411,976,0,93,16,4,4,69
+sqlite_fts5,SQLite FTS5 BM25,1,0,8,0,16,14,14,44,402,976,0,93,16,7,6,64
+nomic_dense,Nomic dense cosine,0,2,7,0,13,16,14,43,402,976,0,93,16,4,3,70
+ofone_lexical,ofONE core lexical recall,4,0,5,0,16,13,14,43,397,976,0,93,16,6,5,66
+ofone_temporal,ofONE temporal provenance lookup,0,0,0,9,12,14,15,41,388,976,122,0,0,0,0,0
+ofone_hybrid,ofONE core hybrid recall with local Nomic vectors,1,2,6,0,15,16,14,45,416,976,0,93,16,4,4,69
+hindsight_chunks,Hindsight exact-chunk recall,0,4,5,0,15,16,14,45,416,976,0,93,16,6,4,67
+gbrain_keyword,GBrain local keyword recall,0,0,0,9,12,14,15,41,388,976,122,0,0,0,0,0
+ofone_provider_pair,ofONE paired Hindsight and GBrain gateway,4,0,5,0,16,13,14,43,397,976,0,93,16,6,5,66
