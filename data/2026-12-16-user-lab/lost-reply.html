@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try the lost reply | User Lab</title>
+<style>
+:root{font:100%/1.5 system-ui,sans-serif;color:#203834;background:#f4f6f0;--ink:#183c36;--teal:#185e50;--line:#c7d4cc;--pale:#e8f2e9;--neutral:#52645c;--paper:#fff;--warning:#73421e;--warning-bg:#faede1;}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1060px;margin:auto;padding:clamp(18px,4vw,50px)}
+header{max-width:680px}
+.kicker{margin:0 0 12px;color:var(--teal);font-size:.8rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+h1{font:500 clamp(2.35rem,6vw,4.8rem)/.99 Georgia,serif;letter-spacing:-.055em;color:var(--ink);margin:0 0 16px}
+h2{font:500 clamp(1.4rem,2.8vw,2rem)/1.1 Georgia,serif;color:var(--ink);margin:0}
+p{margin:0 0 1em}
+header p:last-child{font-size:clamp(1rem,2.3vw,1.15rem)}
+ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;padding:0;gap:8px;margin:24px 0}
+ol li{font-size:.9rem;border-top:3px dotted var(--neutral);padding-top:8px;color:var(--neutral);font-weight:650}
+ol li[aria-current="step"]{border-top:4px solid var(--teal);text-decoration:underline;text-underline-offset:0.2em;color:var(--ink);font-weight:750}
+ol li.done{border-top:4px double var(--teal)}
+ol li.done::after{content:' ✓';font-weight:700;color:var(--teal)}
+ol li,.count,button,.data th,.data td,.screen,h2,caption{overflow-wrap:anywhere}
+@media(max-width:25rem){ol{grid-template-columns:1fr 1fr}}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;margin:0 0 14px}
+button{border:1px solid var(--teal);background:var(--teal);color:white;font:inherit;font-weight:650;border-radius:7px;padding:.7em 1em;cursor:pointer;min-height:44px;min-width:76px}
+button.secondary{background:transparent;color:var(--teal)}
+button:hover{background:#124f43}
+button.secondary:hover{background:var(--pale)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #986535;outline-offset:4px}
+button:disabled{cursor:default;color:#395c51;background:#e5eee8;border-color:var(--line)}
+#description{min-height:3.25em;margin-bottom:12px;color:var(--neutral);max-width:680px;}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(14px,2vw,24px)}
+article header{display:flex;gap:9px;justify-content:space-between;align-items:start;margin-bottom:17px}
+.count{max-width:100%;color:var(--teal);background:var(--pale);font-weight:750;font-size:.8rem;padding:4px 10px;border-radius:24px}
+.count.duplicate{color:var(--warning);background:var(--warning-bg)}
+.display{background:#f5f7f4;border:1px solid #d9e2d9;border-radius:8px;padding:13px 14px;margin:0 0 15px;min-height:110px}
+.display h3,article>h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;color:var(--neutral);margin:0 0 6px}
+.screen{font-weight:650;margin:0;min-height:2.7em}
+.data{border-collapse:collapse;width:100%;font-size:.86rem;color:#2c413a}
+caption{text-align:left;font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;color:var(--neutral);font-weight:700;padding-bottom:6px}
+.data th,.data td{text-align:left;padding:7px 0;border-bottom:1px solid #e1e8e1}
+.data th:last-child,.data td:last-child{text-align:right}
+.data th{font-size:.75rem;color:var(--neutral)}
+.data code{color:var(--teal)}
+.data .empty td{text-align:left;color:var(--neutral)}
+details{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;max-width:740px}
+summary{cursor:pointer;color:var(--teal);font-weight:750;width:fit-content}
+details p{margin:9px 0 5px}
+a{color:var(--teal)}
+@media(max-width:650px){.compare{gap:10px}.compare article{padding:12px}.compare article header{flex-direction:column;margin-bottom:10px}.display{padding:10px;min-height:125px}.data th,.data td{font-size:.78rem}#description{min-height:0}}
+@media(max-width:22rem){.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">User Lab · Interactive example</p>
+<h1>Try the lost reply.</h1>
+<p>This example runs on this page. It makes no bookings. Follow one Friday reservation through a lost reply, a refresh and a retry.</p>
+</header>
+<ol aria-label="Demonstration steps">
+<li aria-current="step">1. Send</li>
+<li>2. Refresh</li>
+<li>3. Retry</li>
+<li>4. History</li>
+</ol>
+<div class="actions">
+<button id="advance" type="button">Save and drop the reply</button>
+<button id="reset" class="secondary" type="button" disabled>Reset</button>
+</div>
+<p id="description" role="status">Both forms are ready to reserve a place for Friday. Neither has a booking yet.</p>
+<section class="compare" aria-label="Comparison of the two retry behaviors">
+<article id="earlier" aria-labelledby="earlier-title">
+<header><h2 id="earlier-title">Before the fix</h2><span class="count">0 stored</span></header>
+<div class="display"><h3>Browser</h3><p class="screen">Friday · Ready to save</p></div>
+<table class="data"><caption>Stored bookings</caption><thead><tr><th scope="col">Reservation</th><th scope="col">Save key</th></tr></thead><tbody><tr class="empty"><td colspan="2">No records yet</td></tr></tbody></table>
+</article>
+<article id="revised" aria-labelledby="revised-title">
+<header><h2 id="revised-title">After the fix</h2><span class="count">0 stored</span></header>
+<div class="display"><h3>Browser</h3><p class="screen">Friday · Ready to save</p></div>
+<table class="data"><caption>Stored bookings</caption><thead><tr><th scope="col">Reservation</th><th scope="col">Save key</th></tr></thead><tbody><tr class="empty"><td colspan="2">No records yet</td></tr></tbody></table>
+</article>
+</section>
+<details>
+<summary>What the browser test checks</summary>
+<p>The same save key identifies one intended write. The server commits that write before the test drops its reply. After the tab refreshes, Retry should reuse that key. The test checks that the final screen and the saved records agree after a reload.</p>
+<p>The repository includes a Playwright test that drops the reply from a real local test service. <a href="https://github.com/h3ro-dev/user-lab#reservation-recovery">Open the reservation recovery test</a>.</p>
+</details>
+<noscript><p>The demonstration needs JavaScript. The save reaches the service before the reply is dropped. When the original behavior retries with a fresh key, two reservations survive a reload. Reusing the first key yields one reservation.</p></noscript>
+</main>
+<script>
+const earlier = document.getElementById('earlier');
+const revised = document.getElementById('revised');
+const description = document.getElementById('description');
+const progress = [...document.querySelectorAll('ol > li')];
+const advance = document.getElementById('advance');
+const reset = document.getElementById('reset');
+const stages = [
+  {
+    next: 'Save and drop the reply',
+    message: 'Both forms are ready to reserve a place for Friday. Neither has a booking yet.',
+    earlier: 'Friday · Ready to save',
+    revised: 'Friday · Ready to save',
+  },
+  {
+    next: 'Refresh the tab',
+    message: 'Both versions saved one booking. Neither confirmation reached the browser.',
+    earlier: 'Lost connection · Save unconfirmed',
+    revised: 'Lost connection · Save unconfirmed',
+  },
+  {
+    next: 'Try saving again',
+    message: 'Before the fix, the form starts over. After the fix, it remembers your first request.',
+    earlier: 'Friday · Save reservation',
+    revised: 'Friday · Retry save',
+  },
+  {
+    next: 'Open booking history',
+    message: 'Before the fix, a new key created a second booking. After the fix, the original key recovered the first booking.',
+    earlier: 'Friday · Reservation confirmed',
+    revised: 'Friday · Original reservation confirmed',
+  },
+  {
+    next: 'Demonstration complete',
+    message: 'Booking history shows two reservations before the fix and one after it.',
+    earlier: 'History · Friday, Friday',
+    revised: 'History · Friday',
+  },
+];
+let stageNumber = 0;
+let earlierRecords = new Map();
+let revisedRecords = new Map();
+
+function requestSave(records, key) {
+  if (!records.has(key)) records.set(key, 'Friday');
+}
+
+function paintPanel(panel, screen, records) {
+  const count = panel.querySelector('.count');
+  count.textContent = records.size + ' stored';
+  count.classList.toggle('duplicate', records.size > 1);
+  panel.querySelector('.screen').textContent = screen;
+  const body = panel.querySelector('tbody');
+  body.replaceChildren();
+
+  if (!records.size) {
+    const row = body.insertRow();
+    row.className = 'empty';
+    const cell = row.insertCell();
+    cell.colSpan = 2;
+    cell.textContent = 'No records yet';
+    return;
+  }
+  for (const [key, reservation] of records) {
+    const row = body.insertRow();
+    row.insertCell().textContent = reservation;
+    const code = document.createElement('code');
+    code.textContent = key;
+    row.insertCell().append(code);
+  }
+}
+
+function redraw() {
+  const stage = stages[stageNumber];
+  description.textContent = stage.message;
+  advance.textContent = stage.next;
+  advance.disabled = stageNumber === stages.length - 1;
+  reset.disabled = stageNumber === 0;
+  progress.forEach((item, index) => {
+    if (index === stageNumber) item.setAttribute('aria-current', 'step');
+    else item.removeAttribute('aria-current');
+    item.classList.toggle('done', index < stageNumber);
+  });
+  paintPanel(earlier, stage.earlier, earlierRecords);
+  paintPanel(revised, stage.revised, revisedRecords);
+}
+
+advance.addEventListener('click', () => {
+  stageNumber += 1;
+  if (stageNumber === 1) {
+    requestSave(earlierRecords, 'save-A');
+    requestSave(revisedRecords, 'save-A');
+  }
+  if (stageNumber === 3) {
+    requestSave(earlierRecords, 'save-B');
+    requestSave(revisedRecords, 'save-A');
+  }
+  redraw();
+  if (advance.disabled) reset.focus();
+});
+reset.addEventListener('click', () => {
+  stageNumber = 0;
+  earlierRecords = new Map();
+  revisedRecords = new Map();
+  redraw();
+  advance.focus();
+});
+</script>
+</body>
+</html>

@@ -8,6 +8,12 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## User Lab browser study · December 16, 2026 (mirrored December 19, 2026)
+
+### [The refresh that got past 480 checks](notes/user-lab-browser-tests.md)
+
+After 480 browser checks passed, refreshing a tab mid-save dropped an in-memory request key and turned one booking into two. Across three synthetic apps, User Lab ran 5,098 full-round browser visits in five minutes on 9 Macs (99 workers: 4,994 passes and 104 known reproductions across three trials taking 289.510, 288.138, and 296.932 seconds)—`10.32×` the 494 visits in separate four-worker controls (web chart) and `5.01×` the 1,018 full-round visits (`4.66×` the 1,095 on-time visits) in a simultaneous 12-worker, three-Mac control (PDF Page 4)—and ships 156 MIT-licensed offline Playwright recovery checks across Chromium, Firefox, and WebKit. [Read the field note](https://www.utlyze.com/notes/user-lab-browser-tests) · [Verify the bundle and checksums](data/2026-12-16-user-lab/README.md) · [Release `2026.12.16-user-lab`](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.16-user-lab) · [Public repo `h3ro-dev/user-lab`](https://github.com/h3ro-dev/user-lab).
+
 ## December 16, 2026 edition
 
 ### [Nine single-note memory lookups couldn’t beat running the prompt twice](notes/single-note-memory-lookups-vs-repeat-noise.md)
