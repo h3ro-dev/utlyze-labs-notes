@@ -1,0 +1,72 @@
+{
+  "source": "Utlyze internal fleet audit, December 2026. Aggregates only. Each comparison holds the input rows fixed within each Mac, not across the entire fleet.",
+  "machines": 9,
+  "start_inclusive_utc": "2026-12-19T18:30:00+00:00",
+  "end_exclusive_utc": "2026-12-26T18:30:00+00:00",
+  "requests": 16093,
+  "chats": 14473,
+  "with_recorded_model_turn": 15922,
+  "at_recheck": {
+    "cancelled": {
+      "requests": 168,
+      "with_recorded_model_turn": 131
+    },
+    "completed": {
+      "requests": 15647,
+      "with_recorded_model_turn": 15647
+    },
+    "failed": {
+      "requests": 229,
+      "with_recorded_model_turn": 104
+    },
+    "held": {
+      "requests": 6,
+      "with_recorded_model_turn": 0
+    },
+    "interrupted": {
+      "requests": 43,
+      "with_recorded_model_turn": 40
+    }
+  },
+  "held_per_chat": [
+    3,
+    2,
+    1
+  ],
+  "comparisons": [
+    {
+      "running": 2,
+      "unstarted": 6,
+      "one_per_idle_chat": 3,
+      "ready": 0,
+      "held": 6
+    },
+    {
+      "running": 4,
+      "unstarted": 6,
+      "one_per_idle_chat": 3,
+      "ready": 0,
+      "held": 6
+    }
+  ],
+  "after_change": [
+    {
+      "utc": "2026-12-26T18:46:41.691Z",
+      "running": 2,
+      "ready": 0,
+      "held": 6
+    },
+    {
+      "utc": "2026-12-26T18:50:45.684Z",
+      "running": 1,
+      "ready": 0,
+      "held": 6
+    },
+    {
+      "utc": "2026-12-26T18:54:42.863Z",
+      "running": 4,
+      "ready": 0,
+      "held": 6
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Which message could a free Mac start? · Utlyze Labs</title>
+<style>
+body{margin:0 auto;max-width:43rem;padding:clamp(.7rem,4vw,2.5rem);background:#f3f5f8;color:#10263e;font:1.08rem/1.52 system-ui,sans-serif}
+header{font-weight:800;letter-spacing:-.02em}header b{color:#194ea6}header span{color:#43596d;font-weight:450}
+h1{margin:.55em 0 .25em;font:normal clamp(2.1rem,5vw,3.7rem)/1.03 Georgia,serif;letter-spacing:-.04em}
+p{margin:.7em 0}footer{border-top:1px solid #a2b3c3;padding-top:1.2rem;font-size:.95rem}
+a{color:#17499c;text-underline-offset:3px}
+.ufq,
+.nv-prose > figure.ufq {
+  --uq-bg: #f8f7f2;
+  --uq-ink: #0c243c;
+  --uq-muted: #42576b;
+  --uq-hair: #c9d1d5;
+  --uq-blue: #154cb7;
+  --uq-calm: #dcf5e9;
+  --uq-green: #07533e;
+  --uq-face: var(--font-sans, system-ui, sans-serif);
+  color: var(--uq-ink);
+  font: 450 1rem/1.36 var(--uq-face);
+  text-align: left;
+  container-type: inline-size;
+  max-width: 43rem;
+  margin: 1.65rem auto 2.45rem;
+  letter-spacing: normal;
+  font-variant-numeric: tabular-nums;
+  color-scheme: light;
+}
+.ufq * {
+  box-sizing: border-box;
+}
+.ufq .ufq-sheet {
+  overflow: hidden;
+  background: var(--uq-bg);
+  border: 1px solid #b4c2ce;
+  border-radius: 14px;
+}
+.ufq .ufq-head,
+.ufq .ufq-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ufq button {
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  border-radius: 7px;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 0;
+  text-align: center;
+  touch-action: manipulation;
+}
+.ufq button:focus-visible {
+  outline: 3px solid #1753d3;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.ufq .ufq-head {
+  background: #10263e;
+  color: #fff;
+  padding: 7px 20px 7px 25px;
+}
+.ufq .ufq-head span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 680;
+  font-size: 1.1rem;
+}
+.ufq .ufq-head i {
+  width: 15px;
+  height: 15px;
+  border-left: 4px solid #ffdc85;
+  border-right: 4px solid #ffdc85;
+}
+.ufq .ufq-head button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #fff;
+  border: 1px solid #778ca1;
+  padding: 0 13px;
+}
+.ufq .ufq-head button:focus-visible {
+  outline-color: #ffdc85;
+}
+.ufq .ufq-head svg {
+  width: 18px;
+  height: 18px;
+}
+.ufq .ufq-counters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #fff;
+  border-bottom: 1px solid var(--uq-hair);
+}
+.ufq .ufq-counters div {
+  display: flex;
+  flex-direction: column;
+  padding: 17px 10px 19px 25px;
+  border-left: 1px solid var(--uq-hair);
+}
+.ufq .ufq-counters div:first-child {
+  border: 0;
+}
+.ufq .ufq-counters div:last-child {
+  background: var(--uq-calm);
+  color: var(--uq-green);
+}
+.ufq .ufq-counters b {
+  font: 560 clamp(2.7rem, 9cqw, 4.3rem) / 1.04 var(--uq-face);
+  letter-spacing: -0.04em;
+  color: inherit;
+}
+.ufq .ufq-counters span {
+  font-size: 1.05rem;
+  font-weight: 630;
+}
+.ufq .ufq-prompt {
+  padding: 20px 24px 14px;
+  color: var(--uq-muted);
+}
+.ufq .ufq-board {
+  margin: 0 24px;
+  display: grid;
+  gap: 9px;
+}
+.ufq .ufq-lane {
+  display: grid;
+  grid-template-columns: 1.06fr repeat(3, 1fr);
+  gap: 9px;
+}
+.ufq .ufq-lane button {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  min-height: 68px;
+  padding: 6px 12px;
+  gap: 2px;
+}
+.ufq [data-chat] {
+  font-weight: 680;
+  border: 1px solid #bfccd5;
+  background: #fff;
+}
+.ufq [data-chat] span {
+  color: var(--uq-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.92em;
+  font-weight: 525;
+}
+.ufq [data-chat][aria-pressed="true"] {
+  background: #173954;
+  color: white;
+  border-color: #173954;
+}
+.ufq [data-chat][aria-pressed="true"] span {
+  color: white;
+}
+.ufq [data-message] {
+  font-size: 1.04rem;
+  color: #664610;
+  background: #fff0c9;
+  border: 1px solid #c99846;
+}
+.ufq [data-state="Ready"] {
+  color: #114c38;
+  background: #c2f0dc;
+  border-color: #5a9e7b;
+}
+.ufq [data-state="Queued"] {
+  color: #184597;
+  background: #e2ecff;
+  border-color: #7799d7;
+}
+.ufq [data-message] span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: 550 0.86rem/1.22 var(--font-mono, monospace);
+}
+.ufq [data-message] i {
+  display: inline-block;
+  width: 9px;
+  height: 10px;
+  border-left: 3px solid;
+  border-right: 3px solid;
+}
+.ufq [data-state="Ready"] i {
+  width: 0;
+  height: 0;
+  border-left: 9px solid;
+  border-block: 6px solid transparent;
+  border-right: 0;
+}
+.ufq [data-state="Queued"] i {
+  width: 10px;
+  height: 10px;
+  border: 2px solid;
+  border-radius: 50%;
+}
+.ufq [data-message] strong {
+  color: inherit;
+  font: 690 1em/1.22 var(--uq-face);
+  letter-spacing: normal;
+}
+.ufq .ufq-actions {
+  margin: 17px 24px 20px;
+}
+.ufq .ufq-actions span {
+  display: flex;
+  gap: 5px;
+  align-items: baseline;
+  color: var(--uq-muted);
+  line-height: 1.2;
+}
+.ufq .ufq-actions b {
+  color: var(--uq-ink);
+  font-size: 1.1em;
+}
+.ufq .ufq-actions i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #768ca0;
+  align-self: center;
+  margin: 0 6px;
+}
+.ufq [data-action="release"] {
+  background: var(--uq-blue);
+  font-weight: 650;
+  color: #fff;
+  padding: 0 18px;
+}
+.ufq .ufq-advice {
+  background: #e6eefb;
+  color: #153d7d;
+  padding: 17px 24px;
+  font-weight: 580;
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #c7d7ed;
+}
+.ufq .ufq-live {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ufq figcaption {
+  font: 450 0.94rem/1.5 var(--uq-face);
+  margin: 12px 0 0;
+  color: var(--k-muted, #4a6178);
+}
+@media (hover: hover) {
+  .ufq button:hover {
+    box-shadow: 0 0 0 2px currentColor;
+  }
+  .ufq [data-action="release"]:hover {
+    background: #0f3e98;
+  }
+}
+@container (max-width:480px) {
+  .ufq .ufq-head {
+    padding: 6px 12px;
+  }
+  .ufq .ufq-head span {
+    font-size: 1rem;
+  }
+  .ufq .ufq-counters div {
+    padding: 10px 0 13px 12px;
+  }
+  .ufq .ufq-counters span {
+    font-size: clamp(0.79rem, 4cqw, 0.98rem);
+  }
+  .ufq .ufq-prompt {
+    padding: 13px 12px;
+    font-size: 0.93rem;
+  }
+  .ufq .ufq-board {
+    margin: 0 11px;
+    gap: 7px;
+  }
+  .ufq .ufq-lane {
+    gap: 6px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ufq .ufq-lane button {
+    align-items: center;
+    font-size: clamp(0.73rem, 4cqw, 0.95rem);
+    padding: 4px 0;
+    min-height: 58px;
+  }
+  .ufq .ufq-lane button span {
+    font-size: 0.87em;
+  }
+  .ufq .ufq-actions {
+    margin: 12px 11px 14px;
+    font-size: clamp(0.75rem, 3.85cqw, 0.95rem);
+  }
+  .ufq .ufq-actions i {
+    margin: 0 2px;
+  }
+  .ufq [data-action="release"] {
+    padding: 0 11px;
+  }
+  .ufq .ufq-advice {
+    font-size: 0.94rem;
+    padding: 13px 12px;
+    min-height: 4.7rem;
+  }
+}
+@media (forced-colors: active) {
+  .ufq button {
+    border: 1px solid ButtonText;
+  }
+}
+
+</style></head><body>
+<header>Utlyze<b>.</b> <span>Labs / Agent fleet</span></header>
+<main><h1>Which message could a free Mac start?</h1>
+<p>We got three answers from the same six messages. Change one hold at a time to see why. Each idle chat can start its first released message.</p>
+<noscript>This offline replay needs JavaScript. Run replay.py with Python 3 for a text version.</noscript>
+<figure class="ufq" data-nv-chrome="figure" aria-label="Interactive agent queue" id="queue-replay"><div class="ufq-sheet"><div class="ufq-head"><span><i aria-hidden="true"></i> Queue replay</span><button data-action="reset" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4v6h6M4 10a8 8 0 1 1 1 7"></path></svg>Reset</button></div><div class="ufq-counters"><div><b data-count="unstarted">6</b><span>Unstarted</span></div><div><b data-count="idleChats">3</b><span>Idle chats</span></div><div><b data-count="ready">0</b><span>Ready now</span></div></div><div class="ufq-prompt">Select a message to release it or put it on hold. Switch a chat between idle and busy.</div><div class="ufq-board"><div class="ufq-lane" role="group" aria-label="Chat A"><button data-chat="0" type="button" aria-pressed="false" aria-label="Chat A busy">Chat A<span>Idle</span></button><button type="button" data-message="0" data-state="Held" aria-label="Message 01, Held. Release"><span><i aria-hidden="true"></i>01</span><strong>Held</strong></button><button type="button" data-message="1" data-state="Held" aria-label="Message 02, Held. Release"><span><i aria-hidden="true"></i>02</span><strong>Held</strong></button><button type="button" data-message="2" data-state="Held" aria-label="Message 03, Held. Release"><span><i aria-hidden="true"></i>03</span><strong>Held</strong></button></div><div class="ufq-lane" role="group" aria-label="Chat B"><button data-chat="1" type="button" aria-pressed="false" aria-label="Chat B busy">Chat B<span>Idle</span></button><button type="button" data-message="3" data-state="Held" aria-label="Message 04, Held. Release"><span><i aria-hidden="true"></i>04</span><strong>Held</strong></button><button type="button" data-message="4" data-state="Held" aria-label="Message 05, Held. Release"><span><i aria-hidden="true"></i>05</span><strong>Held</strong></button></div><div class="ufq-lane" role="group" aria-label="Chat C"><button data-chat="2" type="button" aria-pressed="false" aria-label="Chat C busy">Chat C<span>Idle</span></button><button type="button" data-message="5" data-state="Held" aria-label="Message 06, Held. Release"><span><i aria-hidden="true"></i>06</span><strong>Held</strong></button></div></div><div class="ufq-actions"><span><b data-count="held">6</b> held <i></i> <b data-count="queued">0</b> queued</span><button data-action="release" type="button">Release all</button></div><div class="ufq-advice" data-advice="">Every message is on hold. Try releasing message 02 in chat A.</div><div class="ufq-live" aria-live="polite" aria-atomic="true" data-live=""></div></div><figcaption>Six example messages, grouped as in our audit. You can change the holds here without starting a real job.</figcaption></figure>
+</main>
+<footer>Try releasing all six. Now make chat A busy. A released message can still be waiting for its turn. No messages leave this page.
+<p><a href="https://www.utlyze.com/notes/agent-queue">Read the field note</a> · <a href="https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/data/2026-12-26-agent-queue">Inspect the counts</a></p></footer>
+<script>
+(() => {
+  const chats = [[0, 1, 2], [3, 4], [5]];
+  const names = ["A", "B", "C"];
+  function reset() {
+    return { held: Array(6).fill(true), busy: Array(3).fill(false) };
+  }
+  function readQueue({ held, busy }) {
+    const states = [];
+    for (const [i, row] of chats.entries()) {
+      let taken = busy[i];
+      for (const id of row) {
+        if (held[id]) states[id] = "Held";
+        else {
+          states[id] = taken ? "Queued" : "Ready";
+          taken = true;
+        }
+      }
+    }
+    const count = (state) => states.filter((s) => s === state).length;
+    return {
+      unstarted: states.length,
+      idleChats: busy.filter((x) => !x).length,
+      ready: count("Ready"),
+      queued: count("Queued"),
+      held: count("Held"),
+      states
+    };
+  }
+  function explain(c) {
+    if (c.held === 6)
+      return "Every message is on hold. Try releasing message 02 in chat A.";
+    if (c.ready === 0)
+      return "Every released message is in a busy chat. Switch that chat back to idle.";
+    if (c.ready === 3 && c.queued === 3)
+      return "Three can start, one in each chat. The other three have to wait their turn.";
+    const blocked = c.queued === 1 ? "1 waits for its chat." : c.queued + " wait for their chats.";
+    return c.ready + " can start. " + (c.queued ? blocked : "No released message is waiting for its chat.");
+  }
+  function wireQueue(root) {
+    let controls = reset();
+    const at = (selector) => root.querySelector(selector);
+    function show() {
+      const c = readQueue(controls);
+      for (const v of [
+        "unstarted",
+        "idleChats",
+        "ready",
+        "queued",
+        "held"
+      ])
+        at("[data-count=" + v + "]").textContent = String(c[v]);
+      for (const [index, v] of c.states.entries()) {
+        const button = at("[data-message='" + index + "']");
+        const label = "Message 0" + (index + 1);
+        button.dataset.state = v;
+        button.setAttribute(
+          "aria-label",
+          label + ", " + v + ". " + (v === "Held" ? "Release" : "Put on hold")
+        );
+        button.querySelector("strong").textContent = v;
+      }
+      for (const [index, busy] of controls.busy.entries()) {
+        const button = at("[data-chat='" + index + "']");
+        button.setAttribute("aria-pressed", String(busy));
+        button.setAttribute("aria-label", "Chat " + names[index] + " busy");
+        button.querySelector("span").textContent = busy ? "Busy" : "Idle";
+      }
+      at("[data-advice]").textContent = explain(c);
+      at("[data-live]").textContent = c.ready + " ready, " + c.queued + " queued, " + c.held + " held. " + explain(c);
+    }
+    function change(event) {
+      var _a;
+      const button = (_a = event.target) == null ? void 0 : _a.closest("button");
+      if (!button || !root.contains(button)) return;
+      const { action, message, chat } = button.dataset;
+      if (action === "reset") controls = reset();
+      else if (action === "release") controls.held.fill(false);
+      else if (message !== void 0)
+        controls.held[+message] = !controls.held[+message];
+      else if (chat !== void 0) controls.busy[+chat] = !controls.busy[+chat];
+      else return;
+      show();
+    }
+    show();
+    root.addEventListener("click", change);
+    return () => root.removeEventListener("click", change);
+  }
+  wireQueue(document.getElementById("queue-replay"));
+})();</script></body></html>

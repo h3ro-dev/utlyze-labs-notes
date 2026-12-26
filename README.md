@@ -8,6 +8,14 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## Agent queue · December 26, 2026
+
+### [Six messages waiting. Which one could an AI agent start?](notes/agent-queue.md)
+
+Two counters on our nine Macs said six and three. A free worker could take zero. Try releasing one message at a time, then make a chat busy. The browser example works offline. The Python version checks all 512 combinations.
+
+[Try the controls](https://www.utlyze.com/notes/agent-queue#queue-replay) · [Inspect the counts and methods](data/2026-12-26-agent-queue/) · [Download the example](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-agent-queue)
+
 ## User Lab browser study · December 16, 2026 (mirrored December 19, 2026)
 
 ### [The refresh that got past 480 checks](notes/user-lab-browser-tests.md)
