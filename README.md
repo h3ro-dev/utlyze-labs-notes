@@ -16,6 +16,8 @@ Two counters on our nine Macs said six and three. A free worker could take zero.
 
 [Try the controls](https://www.utlyze.com/notes/agent-queue#queue-replay) · [Inspect the counts and methods](data/2026-12-26-agent-queue/) · [Download the example](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-agent-queue)
 
+[Watch the 40-second replay](https://www.youtube.com/watch?v=-4EkhuQrmAQ) · [Compare two queue rules](https://huggingface.co/spaces/Cryptojim/agent-queue) · [Check the math in a notebook](notebooks/agent-queue.ipynb) · [Get the charts and two-page brief](press/2026-12-26/)
+
 ## User Lab browser study · December 16, 2026 (mirrored December 19, 2026)
 
 ### [The refresh that got past 480 checks](notes/user-lab-browser-tests.md)

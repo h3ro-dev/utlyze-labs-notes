@@ -8,6 +8,8 @@ If we plugged in another Mac right now, which job would it take?
 
 We had six messages waiting for an AI agent. It looked like we could put another machine to work. The trouble was, we couldn't name a single job for it.
 
+[Watch the 40-second replay](https://www.youtube.com/watch?v=-4EkhuQrmAQ) · [Try two different queue rules](https://huggingface.co/spaces/Cryptojim/agent-queue) · [Run the Python notebook](../notebooks/agent-queue.ipynb) · [Download the figures](../press/2026-12-26/)
+
 ## Where the six came from
 
 One chat had three messages. Another had two. The last had one.
