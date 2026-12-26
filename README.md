@@ -18,6 +18,10 @@ Two counters on our nine Macs said six and three. A free worker could take zero.
 
 [Watch the 40-second replay](https://www.youtube.com/watch?v=-4EkhuQrmAQ) · [Compare two queue rules](https://huggingface.co/spaces/Cryptojim/agent-queue) · [Check the math in a notebook](notebooks/agent-queue.ipynb) · [Get the charts and two-page brief](press/2026-12-26/)
 
+### [The dashboard said 50. Then it said 50 again.](notes/dashboard-updates.md)
+
+Nine updates failed while activity changed. The next confirmation came 79 seconds after the first error. The thread count never moved. [Check the 12 attempts](data/dashboard-updates.csv) · [See the timeline](figures/dashboard-updates.png)
+
 ## User Lab browser study · December 16, 2026 (mirrored December 19, 2026)
 
 ### [The refresh that got past 480 checks](notes/user-lab-browser-tests.md)
