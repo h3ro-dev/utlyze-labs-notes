@@ -4,6 +4,12 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the interactive notes](https://www.utlyze.com/notes?tag=utlyze-labs) · [Subscribe via RSS](https://www.utlyze.com/labs/feed.xml) · [Get the data](https://www.utlyze.com/labs/2026-12-13/utlyze-labs-data.zip)
 
+## You can check 20 of the 49 notes an AI threw away
+
+[Which mistake could you miss?](playbooks/review-budget/) Make your pick, then use Python to count every possible split between the two piles.
+
+Try another question from [James Brady’s 48 project and operations exercises](press/2026-12-27-fieldwork/). Both print editions include the sources and a link back to each exercise.
+
 **For FinOps teams** · [Was the tool quiet, or did we stop receiving usage records?](playbooks/quiet-feed/) Work through five cases on paper or run all ten in Python.
 
 [![In one simulated hotel shift, 17 of 27 passed with the full history and 4 of 27 with a short note.](figures/shift.png)](notes/the-room-change-that-stopped-the-close.md)
