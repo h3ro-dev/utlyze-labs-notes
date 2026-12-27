@@ -1,0 +1,15 @@
+94 dates  |  326 versions  |  290 jobs  |  243 first  |  259 final  |  16 recovered
+Unresolved at last save 31
+Same weekday | faster 11/13 | jobs each 42 | first [31, 36] | median minutes [95.277, 27.601] | median start gap (s) [4168.821, 0.066]
+Same weekday, complete | faster 6/6 | jobs each 20 | first [20, 20] | median minutes [120.466, 28.175] | median start gap (s) [5222.572, 0.054]
+Same sites | faster 9/9 | jobs each 21 | first [20, 21] | median minutes [63.766, 26.041] | median start gap (s) [1983.827, 0.027]
+Same sites, complete | faster 8/8 | jobs each 18 | first [18, 18] | median minutes [58.482, 26.841] | median start gap (s) [1843.457, 0.025]
+Dec 4-26 | 18 of 23 days complete at first save | median minutes for those days 25.405
+Drafts rejected / checked at final save [(7, 93), (0, 91), (0, 35)]
+11 problems across 9 corrected drafts | 1 also recovered
+Primary builds passed / recorded [(24, 24), (0, 6), (27, 27)]
+episode | uploads 1 | views 24 | median 24
+clip | uploads 10 | views 5159 | median 426.5
+chapter | uploads 6 | views 659 | median 46
+all edits | uploads 16 | views 5818 | median 181
+15 of 16 shorter edits exceed the episode | 5,842 total YouTube views on 17 uploads

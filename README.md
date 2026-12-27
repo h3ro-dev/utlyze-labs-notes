@@ -8,6 +8,12 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## The third site waited 69 minutes
+
+[Compare 94 days of publishing](https://www.utlyze.com/labs/publishing). Let the independent sites start together, then check how many posts went through. In a separate study, [play the 17 uploads](https://www.utlyze.com/labs/publishing#videos) from one Lab Notes episode and see where the views went.
+
+[Read the field note](notes/publishing-in-parallel.md) · [Recount both studies](data/2026-12-26-publishing/) · [Print the two pages](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.26-measured/Utlyze-Labs-Publishing.pdf) · [Offline study](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.26-measured/Utlyze-Labs-Publishing.zip)
+
 ## Run two exercises with your group
 
 [Which calls would you keep?](https://www.utlyze.com/labs/workshop) We found ten database statements behind one visit. See which two survived, try a second visit, then look for a mistake two memory filters made together.
