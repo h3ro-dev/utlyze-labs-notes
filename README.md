@@ -8,6 +8,12 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## It stopped. Did it stay quiet?
+
+[Hear what happens when we interrupt a voice reply](https://www.utlyze.com/labs/interrupt) or [ask the room to vote first](https://www.utlyze.com/labs/interrupt#quiz). The earlier player let the old audio back in every time we sent it during the pause. The revision stayed quiet. Move the same two sounds into the next answer and one still slips through. Synthetic tones on a simulated line.
+
+[The story](notes/after-the-interruption.md) · [Recount all 72 recordings](data/2026-12-26-voice/) · [Offline listening test](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.26-measured/Utlyze-Labs-Voice.zip)
+
 ## The third site waited 69 minutes
 
 [Compare 94 days of publishing](https://www.utlyze.com/labs/publishing). Let the independent sites start together, then check how many posts went through. In a separate study, [play the 17 uploads](https://www.utlyze.com/labs/publishing#videos) from one Lab Notes episode and see where the views went.

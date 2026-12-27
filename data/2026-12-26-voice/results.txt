@@ -1,0 +1,12 @@
+72 WAVs verified. Each six-block set covers the six possible version orders.
+during_pause
+  earlier | old audio 18/18 | tagged, untagged, new, continuation [18, 18, 18, 18]
+   gap in ms between two 80 ms packets | min, median, max 389.3 400.0 410.7
+  revised | old audio 0/18 | tagged, untagged, new, continuation [0, 0, 18, 18]
+   gap in ms between two 80 ms packets | min, median, max 208.0 218.7 229.3
+  december | old audio 0/18 | tagged, untagged, new, continuation [0, 0, 18, 18]
+   gap in ms between two 80 ms packets | min, median, max 208.0 218.7 229.3
+during_next
+  earlier | old audio 6/6 | tagged, untagged, new, continuation [6, 6, 6, 6]
+  revised | old audio 6/6 | tagged, untagged, new, continuation [0, 6, 6, 6]
+  december | old audio 6/6 | tagged, untagged, new, continuation [0, 6, 6, 6]
