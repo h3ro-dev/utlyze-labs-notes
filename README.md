@@ -4,6 +4,8 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the interactive notes](https://www.utlyze.com/notes?tag=utlyze-labs) · [Subscribe via RSS](https://www.utlyze.com/labs/feed.xml) · [Get the data](https://www.utlyze.com/labs/2026-12-13/utlyze-labs-data.zip)
 
+**For FinOps teams** · [Was the tool quiet, or did we stop receiving usage records?](playbooks/quiet-feed/) Work through five cases on paper or run all ten in Python.
+
 [![In one simulated hotel shift, 17 of 27 passed with the full history and 4 of 27 with a short note.](figures/shift.png)](notes/the-room-change-that-stopped-the-close.md)
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
