@@ -18,6 +18,8 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Which calls would you keep?](https://www.utlyze.com/labs/workshop) We found ten database statements behind one visit. See which two survived, try a second visit, then look for a mistake two memory filters made together.
 
+[Pick a talk for your group](https://www.jamesbrady.org/work#talks) · [Read the one-page guide](https://www.jamesbrady.org/James-Brady-Talks.pdf)
+
 [Print the four sheets](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.26-measured/Utlyze-Labs-Workshop.pdf) · [Get the offline workshop](https://github.com/h3ro-dev/utlyze-labs-notes/releases/download/2026.12.26-measured/Utlyze-Labs-Workshop.zip) · [Check the recorded rows and methods](press/2026-12-26-workshop/)
 
 ## What changed at Utlyze? · December 26, 2026
