@@ -1,0 +1,20 @@
+All 84 decisions, word match and Jev (60, 79)
+Paired outcomes {'both_right': 56, 'both_wrong': 1, 'lost': 4, 'recovered': 23}
+current            10 rows    (10, 10)
+duplicate           4 rows    (4, 4)
+lexical_decoy      10 rows    (4, 10)
+mixed              10 rows    (7, 10)
+negation           10 rows    (8, 5)
+paraphrase         10 rows    (7, 10)
+paraphrase_miss    10 rows    (4, 10)
+superseded         10 rows    (10, 10)
+untrusted          10 rows    (6, 10)
+t03-negation lost
+t05-negation both_wrong
+t07-negation lost
+t08-negation lost
+t11-negation lost
+What could a second look catch if the reviewer was always right?
+Any disagreement             27 reviews, 4 of 5 misses visible
+Only old keep to new skip    20 reviews, 4 of 5 misses visible
+All new skips                49 reviews, 5 of 5 misses visible
