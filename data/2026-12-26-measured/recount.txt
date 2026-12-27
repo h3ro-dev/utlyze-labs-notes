@@ -1,0 +1,24 @@
+Rebuilt candidate counts for all 24 terms from the three public snapshots.
+Candidates to matches, queue 228 to 227, agent 620 to 255.
+Corpus     Mac       Pairs   Faster with index    Median scan / index   Total ms saved incl. setup
+source     M3 Ultra    96              91         133.97 /  64.67 ms        6181.4
+source     M4 Pro      96              95          27.07 /  13.66 ms        1083.6
+source     M4          96              79          20.13 /  12.34 ms         601.9
+generated  M3 Ultra   168             126         336.89 /  18.23 ms       26506.3
+generated  M4 Pro     168             144         102.62 /   3.98 ms       12251.8
+generated  M4         168             145          70.00 /   3.71 ms        8622.8
+Generated set, 1 matches: index faster in 72/72.
+Generated set, 8192 matches: index faster in 2/72.
+Matched file sets in all 792 recorded pairs. Rebuilt generated target sets and independently verified all three source trees.
+Confirmed callbacks 4 to 28 of 32
+24 expired polls cleared. 64 write receipts remained through retries.
+Correct memory choices [60, 79] of 84. Five useful entries left out.
+False decision flags 6 to 0. Correct flags 3 to 5.
+Quiet endings 0 to 36 of 36 with matching video streams.
+Artwork bytes 98298895 to 2462434 with 16 resized files.
+Horizontal overflow 12 to 0 of 16 checks.
+Standby listing and sizing 4 pairs 113.7226 38.6629 s
+Standby listing and sizing 3 pairs 83.2887 27.959 s
+Browser process reads [88, 2]
+Observed free-space change +155.798 GiB across two passes.
+Three readings, each 306,170 bytes to 4,135 bytes in a partial status view.

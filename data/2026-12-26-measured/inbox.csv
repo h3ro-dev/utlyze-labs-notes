@@ -1,0 +1,10 @@
+when,operation,messages,deliveries,receipts,json_bytes
+before,poll,32,32,24,994824
+before,send,32,32,32,480886
+before,ack,32,32,32,17184
+after,poll,32,32,0,0
+after,send,32,32,32,480886
+after,ack,32,32,32,17184
+after_retries,poll,32,32,0,0
+after_retries,send,32,32,32,480886
+after_retries,ack,32,32,32,17184

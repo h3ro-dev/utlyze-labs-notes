@@ -1,0 +1,25 @@
+{
+  "engine_sha256": "0e3c20b9f6573e4b8509d9a42da5779482340c82a48185bd08c2ca6462510538",
+  "ripgrep": "ripgrep 15.2.0",
+  "corpus_sha256": "33e9b7df5114c340fe3021d4300c76bdaf825af44d73c10834d627cd0c317806",
+  "public_repositories": {
+    "h3ro-dev/borg": {
+      "sha": "07e00e97d17c5ceca9504abe6f1ae310d51e442d",
+      "files": 326,
+      "bytes": 4810781,
+      "hash": "cb5aa8808123c5dcedb25145da2a7ceb8737e84d11f9690f40479735f5608091"
+    },
+    "h3ro-dev/user-lab": {
+      "sha": "916662454ed3928f29401b0b43e620235441a332",
+      "files": 123,
+      "bytes": 733301,
+      "hash": "62e86b024bc660640da1cca114dee5ea251994672e4b97e1f82108ff955aaa2e"
+    },
+    "CryptoJym/plimsoll": {
+      "sha": "a573f5ac52b512c3b526b33a5162ad10e7c5bba4",
+      "files": 978,
+      "bytes": 16122992,
+      "hash": "18ea2bd9f016b1deba6fcf04dfd9336c72aba7598d4e6436854c6428f26a5700"
+    }
+  }
+}

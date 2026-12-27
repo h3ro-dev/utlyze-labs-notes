@@ -8,6 +8,16 @@ How do you know an AI is ready to hand its work to someone else? Start with a ho
 
 [Read the two-page research brief](press/2026-12-13/Utlyze-Labs-brief.pdf) · [Get the press kit, image captions and alt text](press/2026-12-13/)
 
+## What changed at Utlyze? · December 26, 2026
+
+We replayed 30 alarms, put three missing changes back into a hotel handoff and checked whether an audio edit changed any pictures. [Explore 22 measurements](https://www.utlyze.com/labs/measured) with the limits of each comparison.
+
+### [Our file index won 265 searches. Where did it lose?](notes/when-search-loses.md)
+
+Both tools found the right files. On one Mac, the index won every search for “queue” and lost every search for “agent.” Compare all 24 terms on three Macs or try data where one identifier occurs in every file.
+
+[See the recorded runs](https://www.utlyze.com/labs/measured#search) · [Recount all 792 pairs](data/2026-12-26-measured/) · [Four printable handouts](press/2026-12-26-measured/) · [Download the offline kit](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured)
+
 ## Agent queue · December 26, 2026
 
 ### [Six messages waiting. Which one could an AI agent start?](notes/agent-queue.md)

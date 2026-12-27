@@ -1,0 +1,33 @@
+response,rejections,old_attempts,new_attempts,old_confirmed,new_confirmed,identical_payload,observed_per_version
+Connection unavailable,0,1,1,1,1,1,1
+Connection unavailable,1,1,2,0,1,1,1
+Connection unavailable,2,1,3,0,1,1,1
+Connection unavailable,3,1,4,0,1,1,1
+Connection unavailable,4,1,5,0,1,1,1
+Connection unavailable,5,1,6,0,1,1,1
+Connection unavailable,6,1,7,0,1,1,1
+Connection unavailable,7,1,7,0,0,1,1
+Timeout,0,1,1,1,1,1,1
+Timeout,1,1,2,0,1,1,1
+Timeout,2,1,3,0,1,1,1
+Timeout,3,1,4,0,1,1,1
+Timeout,4,1,5,0,1,1,1
+Timeout,5,1,6,0,1,1,1
+Timeout,6,1,7,0,1,1,1
+Timeout,7,1,7,0,0,1,1
+Read or write error,0,1,1,1,1,1,1
+Read or write error,1,1,2,0,1,1,1
+Read or write error,2,1,3,0,1,1,1
+Read or write error,3,1,4,0,1,1,1
+Read or write error,4,1,5,0,1,1,1
+Read or write error,5,1,6,0,1,1,1
+Read or write error,6,1,7,0,1,1,1
+Read or write error,7,1,7,0,0,1,1
+Result not visible yet,0,1,1,1,1,1,1
+Result not visible yet,1,1,2,0,1,1,1
+Result not visible yet,2,1,3,0,1,1,1
+Result not visible yet,3,1,4,0,1,1,1
+Result not visible yet,4,1,5,0,1,1,1
+Result not visible yet,5,1,6,0,1,1,1
+Result not visible yet,6,1,7,0,1,1,1
+Result not visible yet,7,1,7,0,0,1,1
