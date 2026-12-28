@@ -1,0 +1,21 @@
+{
+  "schema": "utlyze-labs-fleet-census/1",
+  "source": "Utlyze internal 9-Mac production fleet deduplicated session logs, December 21-25, 2026. Aggregates only; internal host identifiers, client names, personal emails, and account credentials are omitted.",
+  "window_start_mst": "2026-12-21T12:59:29-07:00",
+  "window_end_mst": "2026-12-25T06:51:00-07:00",
+  "window_days": 3.7,
+  "reachable_macs_with_runs": 9,
+  "raw_transcript_files": 11866,
+  "remote_mirrored_files_excluded": 1577,
+  "deduplicated_top_level_sessions": 1509,
+  "deduplicated_subagent_runs": 8701,
+  "deduplicated_total_runs": 10210,
+  "assistant_turns": 1181425,
+  "tokens": {
+    "input": 2069614,
+    "output": 1800462480,
+    "cache_read": 157179113938,
+    "cache_create": 13117059641,
+    "total": 172098705673
+  }
+}

@@ -1,0 +1,13 @@
+benchmark,benchmark_short,source_file,model_version,mean_score,mean_score_pct,stderr,release_date,epoch_run_id,source_url
+SimpleQA Verified,SimpleQA Verified,simpleqa_verified.csv,claude-opus-5-6_max,0.891,89.1,0.0099,2026-12-21,d5tsuHzE7Gu3UkKXDm6C5f,https://epoch.ai/data/benchmark_data.zip
+SimpleQA Verified,SimpleQA Verified,simpleqa_verified.csv,gpt-6.3-astra_max,0.764,76.4,0.0134,2026-12-11,cnzrMBAd97Wsv2tLZjbGPD,https://epoch.ai/data/benchmark_data.zip
+SimpleQA Verified,SimpleQA Verified,simpleqa_verified.csv,gemini-4-neon_xhigh,0.752,75.2,0.0137,2026-11-18,oNv3qiZwkezTmFHngNKsne,https://epoch.ai/data/benchmark_data.zip
+SimpleQA Verified,SimpleQA Verified,simpleqa_verified.csv,claude-sonnet-5-6_max,0.724,72.4,0.0141,2026-12-21,PNnhoWpMf4AsU8n93S8T5X,https://epoch.ai/data/benchmark_data.zip
+Furniture Assembly,3D Spatial,furniture_assembly.csv,claude-opus-5-6_max,0.9416666666666667,94.2,0.0293,2026-12-21,Dokz4nu3Zw7Bg8AHyiQPtQ,https://epoch.ai/data/benchmark_data.zip
+Furniture Assembly,3D Spatial,furniture_assembly.csv,gpt-6.3-astra_max,0.8916666666666667,89.2,0.0396,2026-12-11,Y6mYeUHY3FT4Nhjjd6sRtc,https://epoch.ai/data/benchmark_data.zip
+Furniture Assembly,3D Spatial,furniture_assembly.csv,gemini-4-neon_xhigh,0.8916666666666667,89.2,0.0396,2026-11-18,YPjCpLePrMUYrSLAUtKcVb,https://epoch.ai/data/benchmark_data.zip
+Furniture Assembly,3D Spatial,furniture_assembly.csv,claude-sonnet-5-6_max,0.875,87.5,0.0422,2026-12-21,huCsZRVcHSA8bPTetqYTRY,https://epoch.ai/data/benchmark_data.zip
+Mystery Puzzles,Mystery Logic,mystery_game_puzzles.csv,claude-opus-5-6_max,0.98,98.0,0.0141,2026-12-21,cUZbu6hbeZbvBFaEb2RHfZ,https://epoch.ai/data/benchmark_data.zip
+Mystery Puzzles,Mystery Logic,mystery_game_puzzles.csv,gpt-6.3-astra_max,0.97,97.0,0.0171,2026-12-12,KHJs76o9j2A3T6LN8ufyqj,https://epoch.ai/data/benchmark_data.zip
+Mystery Puzzles,Mystery Logic,mystery_game_puzzles.csv,claude-sonnet-5-6_max,0.86,86.0,0.0349,2026-12-21,XRMgCBDsg8CQhg5mftiDWW,https://epoch.ai/data/benchmark_data.zip
+Mystery Puzzles,Mystery Logic,mystery_game_puzzles.csv,gemini-4-neon_xhigh,0.85,85.0,0.0359,2026-11-18,mJRYugfe4i489xxrkjRLtK,https://epoch.ai/data/benchmark_data.zip

@@ -304,6 +304,61 @@
       "limits": "Single merged coding session example; reported cost is a collector estimate, not an invoice amount, and omits human review time."
     },
     {
+      "slug": "stop-using-opus-5-6",
+      "kind": "note",
+      "date": "2026-12-25",
+      "title": "Stop Using Opus 5.6 Right Now!",
+      "note": "notes/stop-using-opus-5-6.md",
+      "data_dir": "data/2026-12-25-stop-using-opus-5-6",
+      "canonical_url": "https://www.utlyze.com/notes/stop-using-opus-5-6",
+      "in_feed": true,
+      "release_tag": "2026.12.25-stop-using-opus-5-6",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.25-stop-using-opus-5-6",
+      "checksum_manifests": [
+        "data/2026-12-25-stop-using-opus-5-6/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "stop-using-opus-5-6-recount",
+          "cwd": "data/2026-12-25-stop-using-opus-5-6",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "opus-5-6.census-and-baseline",
+          "summary": "3.7-day census (10,210 runs, 1,181,425 turns, 172.10B tokens) and Dec 24 baseline (35.42 vs 4.86 turns, 7.3x leaner; 56,927 vs 15,747 output, 3.6x leaner)",
+          "check_id": "stop-using-opus-5-6-recount",
+          "note_contains": ["10,210 deduplicated Opus 5.6 runs", "1,181,425 assistant turns", "172.10 billion tokens", "35.42 turns per run", "7.3x leaner", "3.6x leaner"],
+          "output_contains": ["10,210 runs, 1,181,425 turns, 172.10B tokens", "Opus 35.42 turns vs Neon 4.86 (7.3x leaner)", "output 56,927 vs 15,747 (3.6x leaner)"]
+        },
+        {
+          "id": "opus-5-6.bureaucracy-and-context-cliff",
+          "summary": "4.21% bureaucracy (7,766 of 184,559 analyzed Dec 24 Opus turns across 5,636 sessions); context depth 0.01 at 100k-150k vs 1.13 at 150k-200k; 13.7% compaction failure (68/497)",
+          "check_id": "stop-using-opus-5-6-recount",
+          "note_contains": ["7,766 of 184,559 assistant turns across 5,636 sessions", "4.21%", "8,755 turns", "1.13 per 100 turns", "68 of 497 settled Claude compactions (13.7%)"],
+          "output_contains": ["overtest 7,766/184,559 = 4.21%", "100k-150k (8,755) 0.00 drift / 0.01 bur / 0.05 corr", "150k-200k (4,680) 1.62 drift / 1.13 bur / 0.21 corr (4.2x)", "Claude 68/497 (13.7%) failed"]
+        },
+        {
+          "id": "opus-5-6.matched-speed-and-board-turnaround",
+          "summary": "Matched leaf coding p50 22.7m vs 35.5m (1.56x) & p90 59.7m vs 120.7m (2.02x); board 24h vs 5h 05m (5.083h) 8.3x tasks/hr & 329 XP/hr (4.0x)",
+          "check_id": "stop-using-opus-5-6-recount",
+          "note_contains": ["p50 of 22.7 minutes vs 35.5 minutes", "p90 of 59.7 minutes vs 120.7 minutes", "5 hours 5 minutes", "8.3x more finished tasks per hour", "329 XP per hour"],
+          "output_contains": ["speed p50 22.7m vs 35.5m (1.56x), p90 59.7m vs 120.7m (2.02x)", "5h 05m = 5.083h", "8.3x/hr", "XP/hr 82.7 -> 329 (4.0x)"]
+        },
+        {
+          "id": "opus-5-6.epoch-external-benchmarks",
+          "summary": "External Epoch AI Benchmark Hub scores (Dec 2026): SimpleQA Verified 89.1%, Furniture Assembly (3D Spatial) 94.2%, Mystery Puzzles (Mystery Logic) 98.0%",
+          "check_id": "stop-using-opus-5-6-recount",
+          "note_contains": ["Epoch AI Benchmark Hub", "89.1% on SimpleQA Verified", "94.2% on Furniture Assembly (3D Spatial)", "98.0% on Mystery Puzzles (Mystery Logic)"],
+          "output_contains": ["Epoch AI Benchmark Hub (Opus 5.6): SimpleQA Verified 89.1%, Furniture Assembly (3D Spatial) 94.2%, Mystery Puzzles (Mystery Logic) 98.0%"]
+        }
+      ],
+      "limits": "Scrubbed aggregate production telemetry across 9 reachable Macs (Dec 21-25, 2026) and internal task-board ledger (Dec 24 24h vs Dec 25 5h 05m isolated Neon); observational cutover (non-randomized), raw transcripts withheld for privacy, Grok eval XP (975) separated and 06:05 multi-seat failover disclosed, external benchmark scores attributed to Epoch AI Benchmark Hub (Dec 2026)."
+    },
+    {
       "slug": "user-lab-browser-tests",
       "kind": "note",
       "date": "2026-12-17",

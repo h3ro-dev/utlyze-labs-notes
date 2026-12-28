@@ -66,6 +66,12 @@ Nine updates failed while activity changed. The next confirmation came 79 second
 
 One coding session helped build an alarm that tells us when the cost records stop coming in. We know the change merged. The report gives us the session cost. The bill and the review time are still unknown. [Trace a change of your own](https://www.utlyze.com/labs/one-change) · [Print the worksheet](press/2026-12-26/Utlyze-One-Change.pdf)
 
+## Opus 5.6 field warning · December 25, 2026 (evidence mirror reconciled December 28, 2026)
+
+### [Stop Using Opus 5.6 Right Now!](notes/stop-using-opus-5-6.md)
+
+Across 9 Macs, 10,210 deduplicated Opus 5.6 runs, and 1,181,425 assistant turns (Dec 21–25, 2026), Opus 5.6 closed 2 of 44 threads in 24 hours on December 24 (4.5%, 57 of 260 tasks, 4.21% over-testing bureaucracy across 184,559 analyzed Dec 24 turns, 13.7% compaction failures across 497 settled compactions). Over the 5 hours 5 minutes (5.08 hours) after switching leadership to Gemini 4 Neon on December 25, isolated Neon completed 100 of 164 tasks (61.0%, 8.3x tasks/hr, 329 XP/hr) and closed 16 threads, while bounded Opus 5.6 under 100k tokens stayed at 0.00 drift. [Read the interactive field warning](https://www.utlyze.com/notes/stop-using-opus-5-6) · [Inspect the aggregate tables and recount script](data/2026-12-25-stop-using-opus-5-6/) · [Release `2026.12.25-stop-using-opus-5-6`](https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.25-stop-using-opus-5-6).
+
 ## User Lab browser study · December 16, 2026 (mirrored December 19, 2026)
 
 ### [The refresh that got past 480 checks](notes/user-lab-browser-tests.md)
@@ -121,7 +127,7 @@ On one M3 Ultra workload, we replaced a rough estimate of 184 tokens per second 
 Download this repository and run one command from its top-level directory (Python 3.9+ standard library; Node 22+ adds the two `.mjs` checks):
 
 ```sh
-python3 verify.py                  # all 16 notes, 2 playbooks, 5 press kits, 190 hashed files, 15 scripts, and headline claims
+python3 verify.py                  # all 17 notes, 2 playbooks, 5 press kits, 201 hashed files, 16 scripts, and headline claims
 python3 verify.py agent-queue      # check one article in under 0.2 seconds (see --list for all slugs)
 python3 verify.py --online         # also check live utlyze.com pages, RSS feed, GitHub Releases, and Workgrade APIs
 python3 verify.py --json           # emit a machine-readable verification receipt (utlyze-labs-verify/1)

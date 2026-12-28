@@ -1,0 +1,14 @@
+model,total_runs,top_level_runs,subagent_runs,mean_assistant_turns,p95_assistant_turns,mean_output_tokens_per_run,total_tool_calls,total_tool_errors,tool_error_rate_pct
+claude-opus-5-6,5996,654,5342,35.42,99.0,56927.1,400044,9049,2.26
+gemini-4-neon,2413,2413,0,4.86,24.0,15746.8,78676,2686,3.41
+claude-haiku-5-5,449,8,441,1.51,3.0,3874.7,687,79,11.50
+claude-sonnet-5-5,288,7,281,4.82,7.0,4039.7,1513,6,0.40
+claude-opus-5-5,243,82,161,9.95,68.0,8583.0,6129,157,2.56
+unknown,179,51,128,0.82,1.0,0.0,0,0,0.00
+claude-sonnet-5-6,134,17,117,4.49,25.0,4596.8,678,21,3.10
+gpt-6.3-astra,41,41,0,7.41,35.0,14118.6,2690,21,0.78
+grok-4.7,35,35,0,1.00,1.0,0.0,0,0,0.00
+gpt-6.2-sol,15,9,6,4.27,6.0,12583.8,912,18,1.97
+claude-sonnet-other,6,0,6,1.00,1.0,300.8,3,0,0.00
+claude-opus-other,5,0,5,17.00,27.0,30600.2,95,1,1.05
+gpt-6-luna,1,1,0,1.00,1.0,5.0,0,0,0.00

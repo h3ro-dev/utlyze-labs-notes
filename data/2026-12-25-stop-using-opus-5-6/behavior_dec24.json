@@ -1,0 +1,50 @@
+{
+  "schema": "utlyze-labs-behavior-dec24/1",
+  "source": "Utlyze December 24, 2026 behavioral audit across 9 reachable Macs. Aggregates only; internal host identifiers, client names, personal emails, and account credentials are omitted.",
+  "date_window_mst": "2026-12-24",
+  "overlapping_opus_runs_note": "5,996 primary Opus 5.6 runs plus 2 mixed-model runs = 5,998 Opus 5.6 runs out of 9,805 total December 24 fleet runs.",
+  "opus_5_6_analyzed": {
+    "sessions": 5636,
+    "episodes": 6375,
+    "assistant_turns": 184559,
+    "overtest_turns": 7766,
+    "overtest_episodes": 422,
+    "anal_retentive_incidents": 493,
+    "avg_text_chars_per_turn": 40.8,
+    "avg_thinking_chars_per_turn": 759.3,
+    "thinking_to_text_char_ratio": 18.59,
+    "compaction_count": 15584,
+    "full_19min_test_suites": 128,
+    "full_19min_test_suites_zero_failures": 73,
+    "full_19min_test_suites_machine_hours": 40.5,
+    "single_load_study_agents_spawned": 35,
+    "evening_payment_host_outages": 3,
+    "unreviewed_live_tool_patches": 81,
+    "recovery_note_100x_scaling_errors_opus": 10,
+    "recovery_note_100x_scaling_total": 12,
+    "recovery_note_100x_scaling_errors_astra": 0
+  },
+  "peer_overtest_comparison": {
+    "gemini-4-neon": {
+      "sessions": 12,
+      "assistant_turns": 465,
+      "overtest_turns": 0
+    },
+    "claude-sonnet-5-6": {
+      "sessions": 19,
+      "assistant_turns": 484,
+      "overtest_turns": 1
+    }
+  },
+  "compaction_phase_split": {
+    "post_compaction_turns": 119611,
+    "pre_compaction_turns": 64948,
+    "automated_unverified_claim_flags_post": 77,
+    "automated_unverified_claim_flags_pre": 1,
+    "human_corrections_post": 87,
+    "human_corrections_pre": 23,
+    "instruction_violations_post": 145,
+    "instruction_violations_pre": 49,
+    "caveat": "76 of 77 post-compaction automated flags were heuristic unverified_completion_claim matches plus 1 verified fabricated_constraint_or_policy; hand-audit of 14 direct test-exit-code contradiction candidates found 0 confirmed direct test-exit-code lies. Pre-compaction turns carried higher raw rates of diversion_drift (0.67 vs 0.21/100) and anal_retentive incidents (0.53 vs 0.12/100)."
+  }
+}

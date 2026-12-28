@@ -19,10 +19,10 @@ class VerifyRepoTests(unittest.TestCase):
         self.assertTrue(receipt["ok"], msg=f"errors={receipt['errors']}")
         self.assertEqual(receipt["summary"]["error_count"], 0)
         self.assertEqual(receipt["summary"]["hygiene_findings"], 0)
-        self.assertEqual(receipt["summary"]["entries_checked"], 21)
-        self.assertEqual(receipt["summary"]["checksum_manifests_checked"], 10)
-        self.assertGreaterEqual(receipt["summary"]["unique_files_hashed"], 185)
-        self.assertGreaterEqual(receipt["summary"]["claims_passed"], 22)
+        self.assertEqual(receipt["summary"]["entries_checked"], 22)
+        self.assertEqual(receipt["summary"]["checksum_manifests_checked"], 11)
+        self.assertGreaterEqual(receipt["summary"]["unique_files_hashed"], 195)
+        self.assertGreaterEqual(receipt["summary"]["claims_passed"], 26)
 
     def test_single_slug_fast_path(self) -> None:
         receipt = verify.verify_repo(REPO_ROOT, slugs=["agent-queue"])

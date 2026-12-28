@@ -1,0 +1,7 @@
+pool,model,succeeded_runs,reviewed_runs,accepted_or_clean_runs,broken_runs,p50_minutes,mean_minutes,p90_minutes,scope_note
+dec24_first_pass_slice,claude-opus-5-6,16,16,4,12,,,41.0,Small non-randomized Dec 24 slice where Opus drew heavier UI items
+dec24_first_pass_slice,gemini-4-neon,26,26,20,6,,,26.0,Small non-randomized Dec 24 slice; neither model passed first try clean
+matched_leaf_coding_pool,claude-opus-5-6,404,264,253,10,35.5,53.9,120.7,13x larger matched delegated leaf coding pool (Dec 24-25; 1 quiet-gate stall)
+matched_leaf_coding_pool,gemini-4-neon,556,296,282,13,22.7,30.8,59.7,13x larger matched delegated leaf coding pool (Dec 24-25; 1 declined)
+all_dispatcher_strict_24h,claude,407,,,,38.1,,,Strict 24h all-dispatcher delegated queue p50 reference
+all_dispatcher_strict_24h,gemini-4-neon,645,,,,20.1,,,Strict 24h all-dispatcher delegated queue p50 reference

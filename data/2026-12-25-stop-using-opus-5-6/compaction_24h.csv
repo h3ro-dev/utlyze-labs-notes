@@ -1,0 +1,4 @@
+runtime_family,settled_compactions,failed_compactions,completed_compactions,cancelled_compactions
+claude,497,68,429,2
+gemini-4-neon,0,0,0,0
+gpt-6.3-astra,0,0,0,0
