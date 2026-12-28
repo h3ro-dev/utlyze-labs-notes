@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import email.utils
 import hashlib
 import json
 import re
@@ -40,7 +41,7 @@ SKIP_DIRS = {".git", "__pycache__", "node_modules", "tests"}
 HYGIENE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("macos_user_path", re.compile(r"/Users/[A-Za-z0-9._-]+/")),
     ("linux_home_path", re.compile(r"/home/[A-Za-z0-9._-]+/")),
-    ("internal_host", re.compile(r"\bStudio[0-8]\b|\bstudio[0-8]\b")),
+    ("internal_host", re.compile(r"\b[Ss]tudio ?[0-8]\b")),
     ("private_key", re.compile(r"BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY")),
     ("api_token", re.compile(r"\b(?:sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|xoxb-[A-Za-z0-9-]+)\b")),
 ]
@@ -231,6 +232,7 @@ def verify_repo(
     slugs: list[str] | None = None,
     online: bool = False,
     require_node: bool = False,
+    strict_feed: bool = False,
 ) -> dict[str, Any]:
     t_start = time.monotonic()
     manifest_path = root / "evidence.json"
@@ -276,18 +278,60 @@ def verify_repo(
             coverage_errors.append(msg)
             errors.append(msg)
 
-    # 2. Live RSS feed fetch when --online
+    # 2. Live RSS feed fetch & reverse-coverage check when --online
     feed_links: set[str] | None = None
+    unmirrored_feed_items: list[dict[str, str]] = []
     feed_error: str | None = None
     if online and manifest.get("feed_url"):
         try:
             xml_text = fetch_text(manifest["feed_url"], use_browser_ua=True)
             feed_root = ET.fromstring(xml_text)
-            feed_links = {
-                (el.text or "").strip().rstrip("/")
-                for el in feed_root.findall(".//item/link")
-                if el.text
-            }
+            feed_links = set()
+            feed_items: list[dict[str, str]] = []
+            for item in feed_root.findall(".//item"):
+                link_el = item.find("link")
+                if link_el is None or not (link_el.text or "").strip():
+                    continue
+                url = link_el.text.strip().rstrip("/")
+                feed_links.add(url)
+                title = (item.findtext("title") or "").strip()
+                pub_raw = (item.findtext("pubDate") or "").strip()
+                pub_iso = ""
+                if pub_raw:
+                    try:
+                        parsed = email.utils.parsedate_to_datetime(pub_raw)
+                        if parsed.tzinfo is None:
+                            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+                        pub_iso = parsed.astimezone(dt.timezone.utc).date().isoformat()
+                    except Exception:
+                        pub_iso = ""
+                feed_items.append({"url": url, "title": title, "pub_date": pub_iso})
+
+            since_str = (manifest.get("feed_coverage_since") or "").strip()
+            if not slugs and since_str:
+                registered_urls = {
+                    (e.get("canonical_url") or "").strip().rstrip("/")
+                    for e in all_entries
+                    if e.get("canonical_url")
+                }
+                exempt_urls = {
+                    u.strip().rstrip("/")
+                    for u in (manifest.get("feed_exempt_urls") or [])
+                    if isinstance(u, str) and u.strip()
+                }
+                for fi in feed_items:
+                    if fi["pub_date"] and fi["pub_date"] < since_str:
+                        continue
+                    if fi["url"] not in registered_urls and fi["url"] not in exempt_urls:
+                        unmirrored_feed_items.append(fi)
+                        msg = (
+                            f"[feed-coverage] live RSS item missing from evidence.json "
+                            f"(>= {since_str}): {fi['url']} ({fi['pub_date'] or 'undated'})"
+                        )
+                        if strict_feed:
+                            errors.append(msg)
+                        else:
+                            warnings.append(msg)
         except Exception as exc:
             feed_error = f"RSS feed fetch failed ({manifest['feed_url']}): {exc}"
             errors.append(feed_error)
@@ -544,10 +588,12 @@ def verify_repo(
             "claims_passed": passed_claims,
             "claims_skipped": skipped_claims,
             "hygiene_findings": len(hygiene_findings),
+            "unmirrored_feed_items": len(unmirrored_feed_items),
             "error_count": len(errors),
             "warning_count": len(warnings),
         },
         "coverage_errors": coverage_errors,
+        "unmirrored_feed_items": unmirrored_feed_items,
         "hygiene_findings": hygiene_findings,
         "errors": errors,
         "warnings": warnings,
@@ -665,6 +711,10 @@ def print_human(receipt: dict[str, Any]) -> None:
         print("\nCoverage errors:")
         for ce in receipt["coverage_errors"]:
             print(f"  - {ce}")
+    if receipt.get("unmirrored_feed_items"):
+        print("\nUnmirrored live RSS feed items:")
+        for fi in receipt["unmirrored_feed_items"]:
+            print(f"  - {fi['pub_date'] or 'undated'}  {fi['url']}  ({fi['title']})")
     if receipt["hygiene_findings"]:
         print("\nHygiene findings:")
         for hf in receipt["hygiene_findings"]:
@@ -676,6 +726,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("slugs", nargs="*", help="Optional article or playbook slug(s) to verify.")
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent, help="Repository root.")
     ap.add_argument("--online", action="store_true", help="Also verify live URLs, RSS feed, GitHub Releases, and upstream APIs.")
+    ap.add_argument("--strict-feed", action="store_true", help="With --online, fail if any live RSS item on/after feed_coverage_since lacks an evidence.json mirror.")
     ap.add_argument("--require-node", action="store_true", help="Fail if Node.js is unavailable for .mjs checks.")
     ap.add_argument("--json", action="store_true", help="Output machine-readable JSON receipt.")
     ap.add_argument("--list", action="store_true", help="List all registered slugs and exit.")
@@ -711,6 +762,7 @@ def main(argv: list[str] | None = None) -> int:
         slugs=args.slugs or None,
         online=args.online,
         require_node=args.require_node,
+        strict_feed=args.strict_feed,
     )
     if args.json:
         print(json.dumps(receipt, indent=2, ensure_ascii=False))

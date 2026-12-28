@@ -2,6 +2,7 @@
   "schema": "utlyze-labs-evidence/1",
   "repository": "https://github.com/h3ro-dev/utlyze-labs-notes",
   "feed_url": "https://www.utlyze.com/labs/feed.xml",
+  "feed_coverage_since": "2026-12-13",
   "generated_by": "Byline (Utlyze Labs)",
   "entries": [
     {
