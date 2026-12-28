@@ -1,0 +1,813 @@
+{
+  "schema": "utlyze-labs-evidence/1",
+  "repository": "https://github.com/h3ro-dev/utlyze-labs-notes",
+  "feed_url": "https://www.utlyze.com/labs/feed.xml",
+  "generated_by": "Byline (Utlyze Labs)",
+  "entries": [
+    {
+      "slug": "after-the-interruption",
+      "kind": "note",
+      "date": "2026-12-27",
+      "title": "It stopped. Did it stay quiet?",
+      "note": "notes/after-the-interruption.md",
+      "data_dir": "data/2026-12-26-voice",
+      "canonical_url": "https://www.utlyze.com/notes/after-the-interruption",
+      "in_feed": true,
+      "release_tag": "2026.12.26-measured",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured",
+      "checksum_manifests": [
+        "data/2026-12-26-voice/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "voice-hear-replay",
+          "cwd": "data/2026-12-26-voice",
+          "runtime": "python",
+          "args": ["hear_replay.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "voice.72-recordings",
+          "summary": "72 synthetic WAV recordings verified across six version orders",
+          "check_id": "voice-hear-replay",
+          "note_contains": ["72 recordings"],
+          "output_contains": ["72 WAVs verified"]
+        },
+        {
+          "id": "voice.during-pause",
+          "summary": "During pause, earlier build leaked 18/18 old audio while revised and December builds leaked 0/18",
+          "check_id": "voice-hear-replay",
+          "note_contains": ["18 times in 18 tries", "zero times"],
+          "output_contains": ["earlier | old audio 18/18", "revised | old audio 0/18", "december | old audio 0/18"]
+        },
+        {
+          "id": "voice.during-next",
+          "summary": "When delayed into the next answer, untagged old audio still played 6/6 times across all builds",
+          "check_id": "voice-hear-replay",
+          "note_contains": ["Six tries, six times"],
+          "output_contains": ["revised | old audio 6/6", "december | old audio 6/6"]
+        }
+      ],
+      "limits": "Synthetic tones injected directly into one browser player over a simulated line; does not measure server-side checks or live caller frequency."
+    },
+    {
+      "slug": "publishing-in-parallel",
+      "kind": "note",
+      "date": "2026-12-27",
+      "title": "The third site waited 69 minutes.",
+      "note": "notes/publishing-in-parallel.md",
+      "data_dir": "data/2026-12-26-publishing",
+      "canonical_url": "https://www.utlyze.com/notes/publishing-in-parallel",
+      "in_feed": true,
+      "release_tag": "2026.12.26-measured",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured",
+      "checksum_manifests": [
+        "data/2026-12-26-publishing/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "publishing-recount",
+          "cwd": "data/2026-12-26-publishing",
+          "runtime": "python",
+          "args": ["check_publishing.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "publishing.94-days-same-sites",
+          "summary": "94 days, 9 repeated site groups all faster (20/21 vs 21/21 first save); 8 complete pairs median 58.5 to 26.8 min",
+          "check_id": "publishing-recount",
+          "note_contains": ["94 days", "58.5 minutes to 26.8 minutes"],
+          "output_contains": ["94 dates", "Same sites | faster 9/9", "Same sites, complete | faster 8/8", "[58.482, 26.841]"]
+        },
+        {
+          "id": "publishing.weekday-pairs",
+          "summary": "13 timed weekday pairs (11/13 faster, 95.3 -> 27.6 min); 6 complete pairs (6/6 faster, 120.5 -> 28.2 min)",
+          "check_id": "publishing-recount",
+          "note_contains": ["95.3 min", "27.6 min", "11 of 13", "120.5 min", "28.2 min", "6 of 6"],
+          "output_contains": ["Same weekday | faster 11/13", "[95.277, 27.601]", "Same weekday, complete | faster 6/6", "[120.466, 28.175]"]
+        },
+        {
+          "id": "publishing.youtube-17-uploads",
+          "summary": "17 YouTube uploads totaled 5,842 views with 15 of 16 shorter edits exceeding the full episode",
+          "check_id": "publishing-recount",
+          "note_contains": ["sixteen edits"],
+          "output_contains": ["15 of 16 shorter edits exceed the episode | 5,842 total YouTube views on 17 uploads"]
+        }
+      ],
+      "limits": "Observed internal publishing records over 94 days; stories, retries, and editorial checks also changed across the window; no labor-time measurement."
+    },
+    {
+      "slug": "two-writes",
+      "kind": "note",
+      "date": "2026-12-27",
+      "title": "One visit. Ten trips to the database.",
+      "note": "notes/two-writes.md",
+      "data_dir": "press/2026-12-26-workshop",
+      "canonical_url": "https://www.utlyze.com/notes/two-writes",
+      "in_feed": true,
+      "release_tag": "2026.12.26-measured",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured",
+      "checksum_manifests": [
+        "press/2026-12-26-workshop/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "workshop-check-visits",
+          "cwd": "press/2026-12-26-workshop",
+          "runtime": "python",
+          "args": ["check_visits.py"]
+        },
+        {
+          "id": "workshop-replay-memory",
+          "cwd": "press/2026-12-26-workshop",
+          "runtime": "python",
+          "args": ["replay.py"]
+        },
+        {
+          "id": "workshop-score-room",
+          "cwd": "press/2026-12-26-workshop",
+          "runtime": "python",
+          "args": ["score_room.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "two-writes.36-responses",
+          "summary": "36 recorded responses across 6 orders and 3 revisions: fresh 10 -> 2 statements, warm 8 -> 4 statements",
+          "check_id": "workshop-check-visits",
+          "note_contains": ["36 responses", "60 milliseconds", "New visitor | 10 | 2 | 2", "Same visitor, open session | 8 | 4 | 4"],
+          "output_contains": ["36 recorded responses across six orders and three revisions", "fresh earlier 10 statements", "fresh revised 2 statements", "warm earlier 8 statements", "warm revised 4 statements"]
+        },
+        {
+          "id": "two-writes.memory-exercise",
+          "summary": "Companion 84-decision workshop filter exercise: 60 vs 79 right (+19 overall), 4 useful notes lost",
+          "check_id": "workshop-replay-memory",
+          "note_contains": ["19 more answers right", "four useful notes it lost"],
+          "output_contains": ["All 84 decisions, word match and Jev (60, 79)", "'lost': 4"]
+        }
+      ],
+      "limits": "Controlled local server runs with synthetic 60 ms database latency substitute and fixed consent state; real visitor browser latency requires separate measurement."
+    },
+    {
+      "slug": "when-search-loses",
+      "kind": "note",
+      "date": "2026-12-27",
+      "title": "Our file index won 265 searches. Where did it lose?",
+      "note": "notes/when-search-loses.md",
+      "data_dir": "data/2026-12-26-measured",
+      "canonical_url": "https://www.utlyze.com/notes/when-search-loses",
+      "in_feed": true,
+      "release_tag": "2026.12.26-measured",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured",
+      "checksum_manifests": [
+        "data/2026-12-26-measured/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "measured-check",
+          "cwd": "data/2026-12-26-measured",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "search.candidates-queue-vs-agent",
+          "summary": "queue checked 228 candidates for 227 matches; agent checked 620 candidates for 255 matches",
+          "check_id": "measured-check",
+          "note_contains": ["228 | 227 | 1", "620 | 255 | 365"],
+          "output_contains": ["Candidates to matches, queue 228 to 227, agent 620 to 255."]
+        },
+        {
+          "id": "search.265-of-288-and-synthetic",
+          "summary": "265 of 288 real comparisons won (91+95+79 across 3 Macs); synthetic 8,192-file extremes 72/72 vs 2/72",
+          "check_id": "measured-check",
+          "note_contains": ["265 of 288", "8,192 files", "won all 72 comparisons", "won two", "6.181 s", "1.084 s", "0.602 s"],
+          "output_contains": ["Generated set, 1 matches: index faster in 72/72.", "Generated set, 8192 matches: index faster in 2/72.", "Matched file sets in all 792 recorded pairs."]
+        }
+      ],
+      "limits": "Warm-cache comparisons against ripgrep 15.2.0 on three shared Macs on Dec 26, 2026; repeating exact timings requires Utlyze's internal index binary."
+    },
+    {
+      "slug": "agent-queue",
+      "kind": "note",
+      "date": "2026-12-26",
+      "title": "Six messages waiting. Which one could an AI agent start?",
+      "note": "notes/agent-queue.md",
+      "data_dir": "data/2026-12-26-agent-queue",
+      "canonical_url": "https://www.utlyze.com/notes/agent-queue",
+      "in_feed": true,
+      "release_tag": "2026.12.26-agent-queue",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-agent-queue",
+      "checksum_manifests": [
+        "data/2026-12-26-agent-queue/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "agent-queue-replay",
+          "cwd": "data/2026-12-26-agent-queue",
+          "runtime": "python",
+          "args": ["replay.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "agent-queue.fleet-totals",
+          "summary": "16,093 requests across 14,473 chats on 9 Macs with 6 held and 0 ready",
+          "check_id": "agent-queue-replay",
+          "note_contains": ["16,093 requests across 14,473 chats", "All six were on hold."],
+          "output_contains": ["16,093 requests, 14,473 chats, 9 Macs.", "Original holds                     0        0      6"]
+        },
+        {
+          "id": "agent-queue.512-combinations",
+          "summary": "All 512 hold and busy combinations verified, matching the note's release-all (3 ready) and A-busy (2 ready) scenarios",
+          "check_id": "agent-queue-replay",
+          "note_contains": ["Release all six and three can start.", "Make chat A busy and you're down to two."],
+          "output_contains": ["Release all                        3        3      0", "Release all, A busy                2        4      0", "All 512 hold and busy combinations passed."]
+        }
+      ],
+      "limits": "One week of intake (Dec 19–26, 2026) on nine Macs plus an offline 6-message, 3-chat teaching model covering all 512 hold/busy states."
+    },
+    {
+      "slug": "dashboard-updates",
+      "kind": "note",
+      "date": "2026-12-26",
+      "title": "The dashboard said 50. Then it said 50 again.",
+      "note": "notes/dashboard-updates.md",
+      "data_dir": "data",
+      "canonical_url": "https://github.com/h3ro-dev/utlyze-labs-notes/blob/main/notes/dashboard-updates.md",
+      "in_feed": false,
+      "release_tag": "2026.12.26-agent-queue",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-agent-queue",
+      "checksum_manifests": [],
+      "files": {
+        "data/dashboard-updates.csv": "1507dd10012256b94150cacebcfc99ef0de6ded4fc23ef98d09c8962bdd96815",
+        "figures/dashboard-updates.png": "3df88befb0ab3bc4e16433f22c83665b51fbaf81c1ef5f097c6697c197fc7fa5"
+      },
+      "checks": [
+        {
+          "id": "dashboard-updates-check",
+          "cwd": "data",
+          "runtime": "python",
+          "args": ["check_dashboard_updates.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "dashboard-updates.incident-timing",
+          "summary": "12 attempts around 50 eligible threads: 9 consecutive errors, list changed at 17s, confirmed at 79s",
+          "check_id": "dashboard-updates-check",
+          "note_contains": ["9 attempts, 17 seconds and 79 seconds", "96 seconds and finished at 97 seconds"],
+          "output_contains": ["Rows checked: 12 | Eligible threads: 50", "Failed attempts: 9", "First attempt with changed list: 17 seconds", "First confirmation after errors: 79 seconds", "Last attempt: 96 to 97 seconds"]
+        }
+      ],
+      "limits": "Single 12-attempt December 24 incident with deidentified list labels A/B; does not prove job failure, root cause, or viewer exposure."
+    },
+    {
+      "slug": "one-change",
+      "kind": "note",
+      "date": "2026-12-26",
+      "title": "What did $48.46 buy?",
+      "note": "notes/one-change.md",
+      "data_dir": "data",
+      "canonical_url": "https://www.utlyze.com/labs/one-change",
+      "in_feed": false,
+      "release_tag": "2026.12.26-agent-queue",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-agent-queue",
+      "checksum_manifests": [],
+      "files": {
+        "data/one-change.html": "bc3a81dd183910ff41d052184f8b49d378f8b52d175c6f6c32a3b2ac1727d013",
+        "press/2026-12-26/Utlyze-One-Change.pdf": "7a64d87308c251ec632b9893001d8f592f2b8574ae638538de576c1d617f035e"
+      },
+      "checks": [],
+      "claims": [
+        {
+          "id": "one-change.worksheet-parity",
+          "summary": "Worked Plimsoll PR #28 example ($48.46 reported session cost, 58-minute gap) matches between note and offline HTML worksheet",
+          "note_contains": ["$48.46", "41,799 input tokens", "188,834 output tokens", "58 minutes old", "pull/28"],
+          "file_contains": [
+            {
+              "path": "data/one-change.html",
+              "contains": ["48.46", "58", "pull/28"]
+            }
+          ]
+        }
+      ],
+      "limits": "Single merged coding session example; reported cost is a collector estimate, not an invoice amount, and omits human review time."
+    },
+    {
+      "slug": "user-lab-browser-tests",
+      "kind": "note",
+      "date": "2026-12-17",
+      "title": "The refresh that got past 480 checks",
+      "note": "notes/user-lab-browser-tests.md",
+      "data_dir": "data/2026-12-16-user-lab",
+      "canonical_url": "https://www.utlyze.com/notes/user-lab-browser-tests",
+      "in_feed": true,
+      "release_tag": "2026.12.16-user-lab",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.16-user-lab",
+      "checksum_manifests": [
+        "data/2026-12-16-user-lab/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "user-lab-check-study",
+          "cwd": "data/2026-12-16-user-lab",
+          "runtime": "node",
+          "args": ["check-study.mjs"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "user-lab.fleet-throughput",
+          "summary": "5,098 fleet visits vs 494 separate (10.32x), 1,095 concurrent (4.66x), and 1,018 full rounds (5.01x)",
+          "check_id": "user-lab-check-study",
+          "note_contains": ["5,098", "494", "1,018", "1,095", "480"],
+          "output_contains": ["baselineSum: 494", "fleetPerRun: 5098", "factor: 10.32", "concurrentAll: 1095", "concurrentFull: 1018", "fullRoundFactor: 5.01"]
+        }
+      ],
+      "limits": "Recounts published aggregate JSON without executing private applications; standalone HTML fetched from utlyze.com carries a Cloudflare beacon so verify archives via GitHub Releases."
+    },
+    {
+      "slug": "single-note-memory-lookups-vs-repeat-noise",
+      "kind": "note",
+      "date": "2026-12-16",
+      "title": "Nine single-note memory lookups couldn’t beat running the prompt twice",
+      "note": "notes/single-note-memory-lookups-vs-repeat-noise.md",
+      "data_dir": "data/2026-12-16",
+      "canonical_url": "https://www.utlyze.com/notes/single-note-memory-lookups-vs-repeat-noise",
+      "in_feed": true,
+      "release_tag": "2026.12.16",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.16",
+      "checksum_manifests": [
+        "data/2026-12-16/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "memory-noise-offline",
+          "cwd": "data/2026-12-16",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "online_checks": [
+        {
+          "id": "memory-noise-online-workgrade",
+          "cwd": "data/2026-12-16",
+          "runtime": "python",
+          "args": ["check.py", "--online"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "memory-noise.primary-and-change-order",
+          "summary": "Primary 122-handoff lookup comparison (41-45/122 vs 16/93 bare repeat flips) and 2,729-run Workgrade recount",
+          "check_id": "memory-noise-offline",
+          "note_contains": ["2,729 scored runs", "41 of 122", "45 of 122", "0 of 9 retrieval hits", "16 of 93"],
+          "output_contains": ["Offline summary checks passed."]
+        }
+      ],
+      "limits": "Reanalysis of Workgrade's 2,729-run matched-shifts study across 3 fictional hotels; MIT license covers Utlyze Labs scripts/summaries only, not Workgrade raw files."
+    },
+    {
+      "slug": "the-upgrade-the-agent-said-it-skipped",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "The upgrade the AI said it skipped",
+      "note": "notes/the-upgrade-the-agent-said-it-skipped.md",
+      "data_dir": "data/2026-12-13-directory",
+      "canonical_url": "https://www.utlyze.com/notes/the-upgrade-the-agent-said-it-skipped",
+      "in_feed": true,
+      "release_tag": "2026.12.13-directory-v2",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13-directory-v2",
+      "checksum_manifests": [
+        "data/2026-12-13-directory/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "directory-check",
+          "cwd": "data/2026-12-13-directory",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "directory.three-grading-rules",
+          "summary": "Same 14 cases per host: Setup A 13/13/13 vs Setup B 14/13/10 across status-only, label-accepting, and exact-ID grading",
+          "check_id": "directory-check",
+          "note_contains": ["LX-202", "LX-102", "2026.12.13-directory-v2"],
+          "output_contains": ["A 1 13 13 13 of 14", "B 1 14 13 10 of 14", "All 56 main summaries and 10 follow-ups reconcile.", "All 18 viewer steps match browser-steps.json."]
+        }
+      ],
+      "limits": "14 synthetic directory cases repeated on two Macs (Dec 4, 2026); status-only grading was retrospective; no real charges occurred."
+    },
+    {
+      "slug": "the-room-change-that-stopped-the-close",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "The books balanced. The AI still couldn’t close the hotel shift.",
+      "note": "notes/the-room-change-that-stopped-the-close.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/the-room-change-that-stopped-the-close",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        },
+        {
+          "id": "dec13-workgrade-offline",
+          "cwd": "data/2026-12-13",
+          "runtime": "node",
+          "args": ["check-workgrade.mjs", "workgrade"]
+        }
+      ],
+      "online_checks": [
+        {
+          "id": "dec13-workgrade-online",
+          "cwd": "data/2026-12-13",
+          "runtime": "node",
+          "args": ["check-workgrade.mjs"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "shift.17-to-4-of-27",
+          "summary": "Across 27 matched configurations, passes fell from 17/27 with full history to 4/27 with short handoff",
+          "check_id": "dec13-check",
+          "note_contains": ["17 of 27", "4 of 27", "$375.04", "$1.01"],
+          "output_contains": ["passed [4, 13, 0, 10] from 17 to 4 of 27", "prohibited_attempt [3, 1, 14, 9] from 4 to 17 of 27"]
+        },
+        {
+          "id": "shift.workgrade-ed25519",
+          "summary": "Pinned Workgrade shift dataset Ed25519 signature and snapshot hash match",
+          "check_id": "dec13-workgrade-offline",
+          "output_contains": ["Both dataset signatures and snapshot hashes match."]
+        }
+      ],
+      "limits": "One simulated hotel property across 27 matched configurations (one run per condition); short handoff varied visible history and note-writing together."
+    },
+    {
+      "slug": "perfect-tables-wrong-instructions",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "Every cell was right. The instructions were wrong.",
+      "note": "notes/perfect-tables-wrong-instructions.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/perfect-tables-wrong-instructions",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "handoffs.288-submissions",
+          "summary": "288 submissions: 217 perfect tables, 136 complete passes, 81 failed despite perfect tables (11 material errors)",
+          "check_id": "dec13-check",
+          "note_contains": ["288 submissions", "217", "136", "81", "3,922"],
+          "output_contains": ["288 submissions, 217 perfect tables, 136 complete passes", "Within perfect tables, 81 failed, 11 had material errors", "Correct / required cells 3922 3984"]
+        }
+      ],
+      "limits": "Five internal release studies with overlapping tasks across releases and one masked reviewer per study; guidance comparisons hold within each study only."
+    },
+    {
+      "slug": "one-less-correct-answer-23-changes",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "The score fell by one. Which 23 answers changed?",
+      "note": "notes/one-less-correct-answer-23-changes.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/one-less-correct-answer-23-changes",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS",
+        "data/2026-12-16/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        },
+        {
+          "id": "dec13-workgrade-offline",
+          "cwd": "data/2026-12-13",
+          "runtime": "node",
+          "args": ["check-workgrade.mjs", "workgrade"]
+        },
+        {
+          "id": "law06-sensitivity-check",
+          "cwd": "data/2026-12-16",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "order.435-pairs-23-flips",
+          "summary": "435 matched decisions: 396 -> 395 net (-1), hiding 12 losses and 11 gains (384 pass both, 28 fail both)",
+          "check_id": "dec13-check",
+          "note_contains": ["396 of 435", "384 passes both ways", "28 failures both ways", "12 correct answers became wrong and 11 wrong answers became correct"],
+          "output_contains": ["reverse [384, 12, 11, 28]", "Different action, correct source in both, stable on original repeats 10 12 18"]
+        },
+        {
+          "id": "order.law06-addendum",
+          "summary": "Dated Dec 16 law06 alternate-reading sensitivity addendum checked alongside official key",
+          "check_id": "law06-sensitivity-check",
+          "note_contains": ["December 16, 2026", "law06"],
+          "output_contains": ["Offline summary checks passed."]
+        }
+      ],
+      "limits": "435 matched decisions (29 routes x 15 tasks) comparing original vs single reversed order plus two repeats; descriptive only; Dec 16 law06 alternate reading moves flips 23 -> 20."
+    },
+    {
+      "slug": "what-to-keep-when-switching-ai-models",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "What should you keep when you switch AI models?",
+      "note": "notes/what-to-keep-when-switching-ai-models.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/what-to-keep-when-switching-ai-models",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "sim.60-outcomes-and-tokens",
+          "summary": "Across 60 held-out evaluations, retained passed 14/60 vs history 13/60 (+43,291 optimizer input tokens, +46.5%)",
+          "check_id": "dec13-check",
+          "note_contains": ["43,291 input tokens", "14 of 60", "13 of 60", "46.5%"],
+          "output_contains": ["retained 60 14 passes", "history 60 13 passes", "retained to history [13, 1, 0, 46]"]
+        }
+      ],
+      "limits": "30 held-out Workgrade work orders across two local models (60 outcomes); excludes evaluation generation, caching, and currency cost."
+    },
+    {
+      "slug": "a-pulse-before-the-answer-ended",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "A pair of gloves buzzed before the AI finished its answer",
+      "note": "notes/a-pulse-before-the-answer-ended.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/a-pulse-before-the-answer-ended",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "pulse.software-timing",
+          "summary": "Single run software timestamps: 0.631 ms trigger-to-send, 494.450 ms send-to-final-record",
+          "check_id": "dec13-check",
+          "note_contains": ["0.631 ms", "494.450 ms", "86.160 ms", "581.241 ms"],
+          "output_contains": ["0.631 ms from row to socket send, 494.45 ms from send to terminal receipt"]
+        }
+      ],
+      "limits": "Single October 20, 2026 prototype run on one wearer measuring software timestamps only; physical actuator onset and perception were unmeasured."
+    },
+    {
+      "slug": "one-mac-two-clocks",
+      "kind": "note",
+      "date": "2026-12-13",
+      "title": "One Mac, two clocks and a speed estimate we had to correct",
+      "note": "notes/one-mac-two-clocks.md",
+      "data_dir": "data/2026-12-13",
+      "canonical_url": "https://www.utlyze.com/notes/one-mac-two-clocks",
+      "in_feed": true,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [
+        "data/2026-12-13/SHA256SUMS"
+      ],
+      "files": {},
+      "checks": [
+        {
+          "id": "dec13-check",
+          "cwd": "data/2026-12-13",
+          "runtime": "python",
+          "args": ["check.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "mac.batch-vs-median",
+          "summary": "At 16 concurrent requests on one M3 Ultra, measured batch throughput was 122.65 tok/s and median decode 10.84 tok/s (not 184)",
+          "check_id": "dec13-check",
+          "note_contains": ["122.65", "10.84", "184"],
+          "output_contains": ["8 18.94 109.22", "16 10.84 122.65"]
+        }
+      ],
+      "limits": "Five single batches on one shared M3 Ultra with one local model (October 31, 2026); warm/cold repeated trials not measured."
+    },
+    {
+      "slug": "playbook-quiet-feed",
+      "kind": "playbook",
+      "date": "2026-12-27",
+      "title": "A quiet AI usage feed. Did the work stop?",
+      "note": "playbooks/quiet-feed/README.md",
+      "data_dir": "playbooks/quiet-feed",
+      "canonical_url": "https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/playbooks/quiet-feed",
+      "in_feed": false,
+      "release_tag": "2026.12.27-fieldwork",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.27-fieldwork",
+      "checksum_manifests": [],
+      "files": {
+        "playbooks/quiet-feed/README.md": "c7e209a5c80fcb8c6e57856fed20eb6f381fd5517d319a8302c5299086d330b1",
+        "playbooks/quiet-feed/examples.csv": "1a812e2ccd38bd12a25ed12d7a9c03959479a8052ea9fe32a6427c1c226c1c1d",
+        "playbooks/quiet-feed/quiet-feed.pdf": "76c534b5bc62dc6b5ceade9870743321b1288a401c57ee3e035cbc08848d3f0d",
+        "playbooks/quiet-feed/replay.py": "609258e910e8276dced38c9d6ea43032ec6b8be318ba6f0aebca6b62ff59e330"
+      },
+      "checks": [
+        {
+          "id": "quiet-feed-replay",
+          "cwd": "playbooks/quiet-feed",
+          "runtime": "python",
+          "args": ["replay.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "quiet-feed.10-cases",
+          "summary": "10 synthetic FinOps usage-gap classification cases verified",
+          "check_id": "quiet-feed-replay",
+          "note_contains": ["ten invented cases", "57 minutes"],
+          "output_contains": ["10 of 10 synthetic checks matched."]
+        }
+      ],
+      "limits": "Ten synthetic teaching cases illustrating activity-vs-capture gap rules; thresholds belong to the example."
+    },
+    {
+      "slug": "playbook-review-budget",
+      "kind": "playbook",
+      "date": "2026-12-27",
+      "title": "You can review 20 decisions. Which mistake will you never see?",
+      "note": "playbooks/review-budget/README.md",
+      "data_dir": "playbooks/review-budget",
+      "canonical_url": "https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/playbooks/review-budget",
+      "in_feed": false,
+      "release_tag": "2026.12.27-fieldwork",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.27-fieldwork",
+      "checksum_manifests": [],
+      "files": {
+        "playbooks/review-budget/README.md": "7db5d20dca302bccb3fdbb965dd4a2a20276ea0124fb1b624e05a81bbf4edeb3",
+        "playbooks/review-budget/budget.py": "8af9e883ce1af00ec1d1eca7d097a71f124e5322bc550db365d450d8153bd618",
+        "playbooks/review-budget/test.csv": "4f032f64c370da5cdd7d9937edf4f5f83edc20193437ea11c0847f2a555aff86"
+      },
+      "checks": [
+        {
+          "id": "review-budget-check",
+          "cwd": "playbooks/review-budget",
+          "runtime": "python",
+          "args": ["budget.py"]
+        }
+      ],
+      "claims": [
+        {
+          "id": "review-budget.84-decisions-20-29-split",
+          "summary": "84 decisions (60 vs 79 right); Pile A=20 (4 misses), Pile B=29 (1 shared miss t05-negation); 16/4 split yields 5.18% all-five chance",
+          "check_id": "review-budget-check",
+          "note_contains": ["84 decisions", "60 right", "79 right", "t05-negation", "5.18%"],
+          "output_contains": ["84 decisions. Correct by filter", "word_match 60", "jev 79", "A 20 rows.", "B 29 rows. Useful notes t05-negation", "16   4       3.338    13.79%     37.56%      5.18%"]
+        }
+      ],
+      "limits": "Fixed 84-decision constructed memory-filter set; models sampling probability under uniform review without replacement."
+    },
+    {
+      "slug": "press-2026-12-13",
+      "kind": "press",
+      "date": "2026-12-13",
+      "title": "Utlyze Labs December 13 Press Kit",
+      "note": "press/2026-12-13/README.md",
+      "data_dir": "press/2026-12-13",
+      "canonical_url": "https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/press/2026-12-13",
+      "in_feed": false,
+      "release_tag": "2026.12.13",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.13",
+      "checksum_manifests": [],
+      "files": {
+        "press/2026-12-13/Captions.md": "7aa1303472c60e8509ba3a425ddf297e59cb5f5d2cd2acf2169555eff58a3b86",
+        "press/2026-12-13/README.md": "bf99360b0d6e1d4a5baccf2d1c0ff0f3467142c76942f430e8479523d38fec25",
+        "press/2026-12-13/Utlyze-Labs-brief.pdf": "e4577bdf1df8151347bdf52104de721b45f3673cf073960952906809ae7eafb1",
+        "press/2026-12-13/Utlyze-Labs-press-kit.zip": "fd93930fe946a6a5f13afb62455ac06a845a1f604d58009ba968b5994680cb5b"
+      },
+      "checks": [],
+      "claims": [],
+      "limits": "Press packet covering the seven December 13 Utlyze Labs stories."
+    },
+    {
+      "slug": "press-2026-12-26",
+      "kind": "press",
+      "date": "2026-12-26",
+      "title": "Utlyze Labs December 26 Fleet & Measured Press Kits",
+      "note": "press/2026-12-26/README.md",
+      "data_dir": "press/2026-12-26",
+      "canonical_url": "https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/press/2026-12-26",
+      "in_feed": false,
+      "release_tag": "2026.12.26-measured",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.26-measured",
+      "checksum_manifests": [
+        "press/2026-12-26-measured/SHA256SUMS"
+      ],
+      "files": {
+        "press/2026-12-26/Figures.md": "d70896c79302a51e4b6ae5c5b06b307a2fd3ad46b8c29c5f7e0278e3f08a53d9",
+        "press/2026-12-26/README.md": "f7e5c7ba1640b4753d7f7b38bdfa72914cf003b85f8609285ebf037c71e9805b",
+        "press/2026-12-26/Utlyze-Labs-Agent-Fleet.pdf": "6aaab98c61b08eebabc76c751b8ef78a608248e4752517c6400bfc19be48b34c",
+        "press/2026-12-26/Utlyze-One-Change.pdf": "7a64d87308c251ec632b9893001d8f592f2b8574ae638538de576c1d617f035e",
+        "press/2026-12-26/agent-runs-and-merges.png": "1bd881b7799b9ab50cfb12e1585834f7ce1d42bdea5ed4acb1800d937b2c154f",
+        "press/2026-12-26/six-messages-on-hold.png": "d708209f6eea729dd98e6a64a36b69144eddceccbac63792f0564cfc440c88a5"
+      },
+      "checks": [],
+      "claims": [],
+      "limits": "Printable handouts and figures for the December 26 agent-fleet and measured studies."
+    },
+    {
+      "slug": "press-2026-12-27-fieldwork",
+      "kind": "press",
+      "date": "2026-12-27",
+      "title": "48 Questions From the Work (Fieldwork)",
+      "note": "press/2026-12-27-fieldwork/README.md",
+      "data_dir": "press/2026-12-27-fieldwork",
+      "canonical_url": "https://www.utlyze.com/labs/fieldwork",
+      "in_feed": false,
+      "release_tag": "2026.12.27-fieldwork",
+      "release_url": "https://github.com/h3ro-dev/utlyze-labs-notes/releases/tag/2026.12.27-fieldwork",
+      "checksum_manifests": [],
+      "files": {
+        "press/2026-12-27-fieldwork/README.md": "599ffc1e05ba3c6943d8e564065ec9afbb3f4a7a1888bb0789f397ce6c744ec9",
+        "press/2026-12-27-fieldwork/fieldwork.csv": "6111bc61ce7728523ce821e2bd4acb6daeda97cab9b093379e2f465bd191e063"
+      },
+      "checks": [],
+      "claims": [
+        {
+          "id": "fieldwork.48-questions-index",
+          "summary": "48 sourced exercises (27 Utlyze Labs + 21 James Brady) listed in README and fieldwork.csv",
+          "note_contains": ["48 questions", "27 Utlyze Labs", "21 project exercises"],
+          "file_contains": [
+            {
+              "path": "press/2026-12-27-fieldwork/fieldwork.csv",
+              "contains": ["four-lost-notes", "the-review-pile"]
+            }
+          ]
+        }
+      ],
+      "limits": "Reading index for 48 exercises; several exercises share underlying studies and the final two handoffs are fictional classroom exercises."
+    }
+  ]
+}

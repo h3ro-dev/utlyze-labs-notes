@@ -118,16 +118,18 @@ On one M3 Ultra workload, we replaced a rough estimate of 184 tokens per second 
 
 ## Check the measurements
 
-Download this repository and run these commands in its top-level directory. The first two checks use standard command-line tools and Python 3.9 or later. The final check requires Node 22 or later.
+Download this repository and run one command from its top-level directory (Python 3.9+ standard library; Node 22+ adds the two `.mjs` checks):
 
 ```sh
-cd data/2026-12-13
-shasum -a 256 -c SHA256SUMS
-python3 check.py
-node check-workgrade.mjs workgrade
+python3 verify.py                  # all 16 notes, 2 playbooks, 5 press kits, 190 hashed files, 15 scripts, and headline claims
+python3 verify.py agent-queue      # check one article in under 0.2 seconds (see --list for all slugs)
+python3 verify.py --online         # also check live utlyze.com pages, RSS feed, GitHub Releases, and Workgrade APIs
+python3 verify.py --json           # emit a machine-readable verification receipt (utlyze-labs-verify/1)
 ```
 
-All three checks work offline. Use `node check-workgrade.mjs` without the last argument to compare the two Workgrade datasets to the pinned public originals online. See the [field definitions and sampling limits](data/2026-12-13/README.md). The scripts recount saved observations. They cannot rerun the original models, reproduce a wearer's sensation, or independently validate the judgments.
+Every article, checksum manifest, verification script, headline claim-to-prose assertion, and scope boundary is declared in [`evidence.json`](evidence.json) and verified automatically in [GitHub Actions](.github/workflows/verify-evidence.yml) on every commit. To scaffold the evidence packet for a new Labs article, run `python3 verify.py --scaffold <slug> --date YYYY-MM-DD --title "..." --write`.
+
+All default checks work offline without external packages. The scripts recount saved observations and confirm that headline numbers in `notes/*.md` still match the underlying data and checker output; they cannot rerun the original models, reproduce a wearer’s sensation, or independently validate the judgments. See each dataset’s `README.md` (starting with [December 13](data/2026-12-13/README.md)) for field definitions and sampling limits.
 
 ## Who is behind the work?
 

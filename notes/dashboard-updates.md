@@ -22,7 +22,7 @@ At 79 seconds, we got confirmation for an update with list B. We checked that th
 
 ## Check the timing
 
-This runs in Python 3. Copy it into the same folder as `dashboard-updates.csv` and run it from there.
+Run [`data/check_dashboard_updates.py`](../data/check_dashboard_updates.py) directly (`python3 data/check_dashboard_updates.py`) or run `python3 verify.py dashboard-updates` from the repository root. The logic checked against `dashboard-updates.csv` is:
 
 ```python
 import csv
