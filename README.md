@@ -127,7 +127,7 @@ python3 verify.py --online         # also check live utlyze.com pages, RSS feed,
 python3 verify.py --json           # emit a machine-readable verification receipt (utlyze-labs-verify/1)
 ```
 
-Every article, checksum manifest, verification script, headline claim-to-prose assertion, and scope boundary is declared in [`evidence.json`](evidence.json) and verified automatically in [GitHub Actions](.github/workflows/verify-evidence.yml) on every commit. To scaffold the evidence packet for a new Labs article, run `python3 verify.py --scaffold <slug> --date YYYY-MM-DD --title "..." --write`.
+Every article, checksum manifest, verification script, headline claim-to-prose assertion, and scope boundary is declared in [`evidence.json`](evidence.json) with unit and tamper-detection tests in [`tests/test_verify.py`](tests/test_verify.py) (plus a manual [`workflow_dispatch` workflow](.github/workflows/verify-evidence.yml) for forks or explicit CI runners). To scaffold the evidence packet for a new Labs article, run `python3 verify.py --scaffold <slug> --date YYYY-MM-DD --title "..." --write`.
 
 All default checks work offline without external packages. The scripts recount saved observations and confirm that headline numbers in `notes/*.md` still match the underlying data and checker output; they cannot rerun the original models, reproduce a wearer’s sensation, or independently validate the judgments. See each dataset’s `README.md` (starting with [December 13](data/2026-12-13/README.md)) for field definitions and sampling limits.
 

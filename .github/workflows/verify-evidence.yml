@@ -1,17 +1,28 @@
 name: Verify Evidence
 
+# h3ro-dev disables GitHub-hosted minutes org-wide and keeps self-hosted runners
+# off public repositories. Trigger manually with an explicit runner (matching
+# h3ro-dev/borg's site.yml pattern) or run `python3 verify.py` locally (1.6s).
 on:
-  push:
-    branches: ["main"]
-  pull_request:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: Runner label (ubuntu-latest on external forks, or an explicit runner label)
+        type: string
+        default: ubuntu-latest
+
+permissions:
+  contents: read
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runner || 'ubuntu-latest' }}
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
